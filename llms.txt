@@ -1,0 +1,19 @@
+# RTSS-Afterburner-FixPack
+
+> Windows 10/11 MSI Afterburner + RivaTuner Statistics Server (RTSS) config-level fix toolkit, deadlock recovery utility, official Winget updater, and full Simplified Chinese localization + native USF Chinese skin. Zero modifications to official signed binaries.
+
+## Documentation
+
+- [README.md](README.md): Plain-language user guide, diagnostic evidence for all fixed bugs, and 3-step quickstart.
+- [AGENTS.md](AGENTS.md): Architecture, safety boundaries, Windows encoding invariants (ASCII+CRLF .bat, UTF-8 BOM .ps1, GBK localization), and verification commands for AI coding agents.
+- [LICENSE](LICENSE): MIT License.
+
+## Core Files
+
+- [blacklist.txt](blacklist.txt): Editable list of 40+ WebView2 / Electron / desktop apps excluded from RTSS global hooking (`EnableHooking=0`) to prevent `Access_Hook` global mutex deadlocks.
+- [scripts/fix_toolkit.ps1](scripts/fix_toolkit.ps1): Interactive toolkit for blacklist exclusions, HDR color-space conversion (`HDR=-1/1/2`), disabling Afterburner GPU Power polling stutter (`-GPU* power`), enabling `UseDetours=1`, installing Simplified Chinese UI + skin, automatic backups, and 1-click restore.
+- [scripts/official_updater.ps1](scripts/official_updater.ps1): Official version checker and safe updater via Microsoft Winget (`Guru3D.RTSS`, `Guru3D.Afterburner`, `Guru3D.Afterburner.Beta`) preserving custom profiles and Chinese skin.
+- [scripts/emergency_unlock.ps1](scripts/emergency_unlock.ps1): Windows Wait Chain Traversal scanner to unlock `Access_Hook` deadlocks and pull off-screen `(-32000,-32000)` windows back to the primary monitor.
+- [scripts/build_release.ps1](scripts/build_release.ps1): Clean distributable ZIP builder excluding local backups and `.git`.
+- [localization/default_chn.usf](localization/default_chn.usf): Officially compiled Simplified Chinese Metro main-window skin (`Microsoft YaHei UI`, GDI pixel-hinted).
+- [localization/CHN/Description](localization/CHN/Description): Native RTSS GBK (Codepage 936) Simplified Chinese localization pack metadata.
