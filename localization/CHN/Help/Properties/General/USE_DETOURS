@@ -1,0 +1,2 @@
+使用微软 Detours API 挂钩
+推荐开启！可显著改善 NVIDIA Smooth Motion、DLSS 帧生成及各类游戏叠加层的兼容性，减少闪退。

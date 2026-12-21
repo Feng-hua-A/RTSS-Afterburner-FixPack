@@ -1,0 +1,303 @@
+#src Hotkey handler properties
+#dst 快捷键处理插件属性
+#end
+#src On-Screen Display
+#dst 屏幕叠加显示 (OSD)
+#end
+#src Show On-Screen Display
+#dst 显示 OSD
+#end
+#src Hide On-Screen Display
+#dst 隐藏 OSD
+#end
+#src Toggle On-Screen Display
+#dst 切换显示/隐藏 OSD
+#end
+#src Overlay editor plugin
+#dst 叠加层编辑器插件
+#end
+#src Overlay editor plugin properties
+#dst 叠加层编辑器插件属性
+#end
+#src Programmable overlay modifier 1
+#dst 自定义叠加层快捷键 1
+#end
+#src Programmable overlay modifier 2
+#dst 自定义叠加层快捷键 2
+#end
+#src Programmable overlay modifier 3
+#dst 自定义叠加层快捷键 3
+#end
+#src Programmable overlay modifier 4
+#dst 自定义叠加层快捷键 4
+#end
+#src Programmable overlay modifier properties
+#dst 自定义叠加层动作属性
+#end
+#src Load overlay
+#dst 加载叠加层布局
+#end
+#src Load text file
+#dst 加载文本文件
+#end
+#src View text file
+#dst 查看文本文件
+#end
+#src Move to next text file line
+#dst 移至文本下一行
+#end
+#src Move to previous text file line
+#dst 移至文本上一行
+#end
+#src Set timer to 30 seconds
+#dst 设置 30 秒倒计时
+#end
+#src Set ping address
+#dst 设置 Ping 测试地址
+#end
+#src Reset statistics
+#dst 重置统计数据
+#end
+#src Overlay message
+#dst 叠加层消息
+#end
+#src Overlay layer
+#dst 叠加层图层
+#end
+#src Parameters
+#dst 参数
+#end
+#src Framerate limiter
+#dst 帧率限制器
+#end
+#src Enable framerate limter
+#dst 开启帧率限制器
+#end
+#src Disable framerate limiter
+#dst 关闭帧率限制器
+#end
+#src Toggle framerate limiter
+#dst 切换帧率限制器开关
+#end
+#src Screenshots
+#dst 屏幕截图
+#end
+#src Screen capture
+#dst 截图快捷键
+#end
+#src Screen capture properties
+#dst 截图属性
+#end
+#src Screenshot format
+#dst 截图格式
+#end
+#src Screenshots folder
+#dst 截图保存目录
+#end
+#src Browse
+#dst 浏览
+#end
+#src View
+#dst 查看
+#end
+#src Show On-Screen Display on captured screenshots and videos
+#dst 在截图和录屏中包含 OSD 监控数据
+#end
+#src Videos
+#dst 视频录制
+#end
+#src Video capture
+#dst 录屏快捷键
+#end
+#src Video prerecord
+#dst 预录制快捷键
+#end
+#src Video capture properties
+#dst 视频录制属性
+#end
+#src General
+#dst 常规
+#end
+#src Video format
+#dst 视频格式
+#end
+#src Videos folder
+#dst 视频保存目录
+#end
+#src Video stream
+#dst 视频流
+#end
+#src Capture mode
+#dst 捕获模式
+#end
+#src mixed
+#dst 混合
+#end
+#src desktop
+#dst 桌面
+#end
+#src 3D application
+#dst 3D 应用
+#end
+#src Frame size
+#dst 画面尺寸
+#end
+#src full frame
+#dst 原始全尺寸
+#end
+#src 1/2 frame
+#dst 1/2 尺寸
+#end
+#src 1/3 frame
+#dst 1/3 尺寸
+#end
+#src 1/4 frame
+#dst 1/4 尺寸
+#end
+#src Audio stream
+#dst 音频流
+#end
+#src Downmix multichannel audio to stereo
+#dst 将多声道混缩为立体声
+#end
+#src stereo rip
+#dst 立体声提取
+#end
+#src stereo mix
+#dst 立体声混音
+#end
+#src Mix multiple audio tracks
+#dst 混合多条音轨
+#end
+#src None
+#dst 无
+#end
+#src Auto select
+#dst 自动选择
+#end
+#src DirectSound capture device
+#dst DirectSound 捕获设备
+#end
+#src WASAPI playback device
+#dst WASAPI 播放设备（系统声音）
+#end
+#src WASAPI capture device
+#dst WASAPI 录音设备（麦克风）
+#end
+#src There are no devices
+#dst 没有可用设备
+#end
+#src Audio source #1
+#dst 音频源 #1
+#end
+#src Audio source #2
+#dst 音频源 #2
+#end
+#src Push-To-Talk hotkey
+#dst 按键说话快捷键
+#end
+#src There are no devices available
+#dst 没有可用设备
+#end
+#src Use dedicated encoder server
+#dst 使用独立编码服务器
+#end
+#src Video prerecording properties
+#dst 视频预录制属性
+#end
+#src Prerecord buffer location
+#dst 预录制缓存位置
+#end
+#src file
+#dst 硬盘文件
+#end
+#src RAM
+#dst 内存
+#end
+#src Prerecord buffer time limit, in seconds
+#dst 预录制缓存时长上限（秒）
+#end
+#src Prerecord buffer size limit, in MB
+#dst 预录制缓存大小上限（MB）
+#end
+#src Enable automatic prerecording mode
+#dst 启用自动预录制模式
+#end
+#src Benchmark
+#dst 帧率基准测试
+#end
+#src Begin recording
+#dst 开始记录
+#end
+#src End recording
+#dst 结束记录
+#end
+#src Benchmark properties
+#dst 基准测试属性
+#end
+#src Benchmark results file
+#dst 测试结果文件
+#end
+#src Recreate existing benchmark results files
+#dst 覆盖已有测试结果文件
+#end
+#src Profiles
+#dst 配置文件
+#end
+#src Programmable profile modifier 1
+#dst 自定义配置快捷键 1
+#end
+#src Programmable profile modifier 2
+#dst 自定义配置快捷键 2
+#end
+#src Programmable profile modifier 3
+#dst 自定义配置快捷键 3
+#end
+#src Programmable profile modifier 4
+#dst 自定义配置快捷键 4
+#end
+#src Programmable profile modifier properties
+#dst 自定义配置修改属性
+#end
+#src Description
+#dst 说明
+#end
+#src Target profile (leave blank for global)
+#dst 目标配置文件（留空表示全局 Global）
+#end
+#src Target profile property
+#dst 目标配置属性
+#end
+#src Modifier type
+#dst 修改类型
+#end
+#src set
+#dst 设为
+#end
+#src add
+#dst 增减
+#end
+#src Modifier value
+#dst 修改数值
+#end
+#src Preset
+#dst 预设
+#end
+#src custom
+#dst 自定义
+#end
+#src Set 60 FPS framerate limit
+#dst 将帧率限制设为 60 FPS
+#end
+#src Increase framerate limit
+#dst 提高帧率限制
+#end
+#src Decrease framerate limit
+#dst 降低帧率限制
+#end
+#src Increase Scanline Sync index
+#dst 增大扫描线同步值
+#end
+#src Decrease Scanline Sync index
+#dst 减小扫描线同步值
+#end

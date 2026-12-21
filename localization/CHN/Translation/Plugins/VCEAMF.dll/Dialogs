@@ -1,0 +1,27 @@
+#src AMD VCE encoder
+#dst AMD VCE (AMF) 硬件编码器
+#end
+#src Memory type
+#dst 内存类型
+#end
+#src host
+#dst 主机内存
+#end
+#src Preset
+#dst 预设
+#end
+#src Speed
+#dst 速度优先
+#end
+#src Balanced
+#dst 均衡
+#end
+#src Quality
+#dst 画质优先
+#end
+#src 1 Mbps
+#dst 1 Mbps
+#end
+#src 50 Mbps
+#dst 50 Mbps
+#end

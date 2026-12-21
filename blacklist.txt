@@ -1,0 +1,58 @@
+# RTSS 桌面软件防误注入屏蔽名单（每行一个 .exe 文件名，# 开头为注释）
+# 这些软件都会被写入 RTSS\Profiles\<名称>.cfg -> [Hooking] EnableHooking=0
+# 你可以按需自由增删，重新运行「一键修复.bat」即可生效
+
+# --- 核心组件（最容易引发 Access_Hook 全盘死锁的元凶） ---
+msedgewebview2.exe
+WebViewHost.exe
+
+# --- 聊天 / 办公 / 协作（Chromium / Electron / WebView2） ---
+Feishu.exe
+Lark.exe
+WeChat.exe
+Weixin.exe
+WeChatAppEx.exe
+QQ.exe
+TIM.exe
+DingTalk.exe
+WXWork.exe
+Notion.exe
+Obsidian.exe
+Slack.exe
+Teams.exe
+ms-teams.exe
+
+# --- AI 工具 / 开发客户端 ---
+ChatGPT.exe
+Claude.exe
+Codex.exe
+Antigravity.exe
+cc-switch.exe
+Cursor.exe
+Code.exe
+Trae.exe
+Windsurf.exe
+
+# --- 代理 / 抓包 / 远程控制 ---
+Sparkle.exe
+Clash Verge.exe
+clash-verge.exe
+FlClash.exe
+v2rayN.exe
+SunloginClient.exe
+ToDesk.exe
+
+# --- 安全软件 / 托盘小工具 / 驱动控制面板 ---
+HipsTray.exe
+HipsMain.exe
+Twinkle Tray.exe
+OneDrive.exe
+IntelGraphicsSoftware.exe
+Snipaste.exe
+PixPin.exe
+PowerToys.exe
+Quicker.exe
+Listary.exe
+utools.exe
+wps.exe
+wpsoffice.exe

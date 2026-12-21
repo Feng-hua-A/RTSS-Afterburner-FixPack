@@ -1,0 +1,399 @@
+#src Add embedded object
+#dst 添加嵌入对象
+#end
+#src Data source
+#dst 数据源
+#end
+#src Text table
+#dst 文本表格
+#end
+#src Add label
+#dst 添加标签
+#end
+#src Add current value macro
+#dst 添加当前值宏
+#end
+#src Add embedded graph
+#dst 添加嵌入图表
+#end
+#src Add embedded image
+#dst 添加嵌入图片
+#end
+#src use current template
+#dst 使用当前模板
+#end
+#src use custom template
+#dst 使用自定义模板
+#end
+#src use static image
+#dst 使用静态图片
+#end
+#src Embedded animated image settings
+#dst 嵌入动态图片设置
+#end
+#src Image template
+#dst 图片模板
+#end
+#src Image template properties
+#dst 图片模板属性
+#end
+#src Image width, in pixels or symbols if negative
+#dst 图片宽度（像素，负数表示字符数）
+#end
+#src Image height, in pixels or symbols if negative
+#dst 图片高度（像素，负数表示字符数）
+#end
+#src Sprite animation minimum, in data source units
+#dst 精灵动画最小值（数据源单位）
+#end
+#src Sprite animation maximum, in data source units
+#dst 精灵动画最大值（数据源单位）
+#end
+#src Sprite animation bias
+#dst 精灵动画偏移
+#end
+#src Minimum rotation angle
+#dst 最小旋转角度
+#end
+#src Maximum rotation angle
+#dst 最大旋转角度
+#end
+#src Sprite X, in pixels
+#dst 精灵图 X 坐标（像素）
+#end
+#src Sprite Y, in pixels
+#dst 精灵图 Y 坐标（像素）
+#end
+#src Sprite width, in pixels
+#dst 精灵图宽度（像素）
+#end
+#src Sprite height, in pixels
+#dst 精灵图高度（像素）
+#end
+#src Rotation angle
+#dst 旋转角度
+#end
+#src Sprites number
+#dst 精灵帧数
+#end
+#src Sprites number per line
+#dst 每行精灵数
+#end
+#src Resize image to layer extent
+#dst 缩放图片以适配图层大小
+#end
+#src Embedded graph settings
+#dst 嵌入图表设置
+#end
+#src Graph template
+#dst 图表模板
+#end
+#src Graph template properties
+#dst 图表模板属性
+#end
+#src Graph width, in pixels or symbols if negative
+#dst 图表宽度（像素，负数表示字符数）
+#end
+#src Graph height, in pixels or symbols if negative
+#dst 图表高度（像素，负数表示字符数）
+#end
+#src Graph margin, in pixels
+#dst 图表边距（像素）
+#end
+#src Graph minimum, in data source units
+#dst 图表最小值（数据源单位）
+#end
+#src Graph maximum, in data source units
+#dst 图表最大值（数据源单位）
+#end
+#src Range minimum, in data source units
+#dst 范围最小值（数据源单位）
+#end
+#src Range maximum, in data source units
+#dst 范围最大值（数据源单位）
+#end
+#src Autoscale graph
+#dst 图表自动缩放
+#end
+#src Graph style
+#dst 图表样式
+#end
+#src graph
+#dst 折线图
+#end
+#src diagram
+#dst 柱状图
+#end
+#src barchart
+#dst 条形图
+#end
+#src bar range
+#dst 区间条
+#end
+#src Graph background
+#dst 图表背景
+#end
+#src enabled
+#dst 启用
+#end
+#src disabled
+#dst 禁用
+#end
+#src Graph orientation
+#dst 图表方向
+#end
+#src horizontal
+#dst 水平
+#end
+#src vertical
+#dst 垂直
+#end
+#src Graph direction
+#dst 图表走向
+#end
+#src normal
+#dst 正向
+#end
+#src mirrored
+#dst 镜像
+#end
+#src Resize graph to layer extent
+#dst 缩放图表以适配图层大小
+#end
+#src Embedded image settings
+#dst 嵌入图片设置
+#end
+#src Layer properties
+#dst 图层属性
+#end
+#src Name
+#dst 名称
+#end
+#src Visibility source
+#dst 可见性条件源
+#end
+#src Hypertext
+#dst 超文本内容
+#end
+#src Use custom text color
+#dst 使用自定义文字颜色
+#end
+#src Use custom background color
+#dst 使用自定义背景颜色
+#end
+#src Border, in pixels, inner or outer if negative
+#dst 边框（像素，负数表示外边框）
+#end
+#src Text size, in percents
+#dst 文字大小（百分比）
+#end
+#src Text alignment, in symbols, left or right if negative
+#dst 文字对齐（字符数，负数表示右对齐）
+#end
+#src Use fixed size alignment
+#dst 使用固定宽度对齐
+#end
+#src Resize layer to content
+#dst 图层自动适配内容大小
+#end
+#src Manual extent origin
+#dst 手动指定范围原点
+#end
+#src Sticky layer position
+#dst 吸附固定图层位置
+#end
+#src Margins
+#dst 边距
+#end
+#src Apply
+#dst 应用
+#end
+#src Add new data sources
+#dst 添加新数据源
+#end
+#src Data provider
+#dst 数据提供者
+#end
+#src Export
+#dst 导出
+#end
+#src Data source settings
+#dst 数据源设置
+#end
+#src AIDA64 sensor properties
+#dst AIDA64 传感器属性
+#end
+#src ID
+#dst ID
+#end
+#src Overlay data source properties
+#dst 叠加层数据源属性
+#end
+#src Units
+#dst 单位
+#end
+#src Format
+#dst 格式
+#end
+#src Correction formula
+#dst 校正公式
+#end
+#src HWiNFO64 sensor properties
+#dst HWiNFO64 传感器属性
+#end
+#src Type
+#dst 类型
+#end
+#src Instance
+#dst 实例
+#end
+#src MSI Afterburner sensor properties
+#dst MSI Afterburner 传感器属性
+#end
+#src HAL sensor properties
+#dst 内置 HAL 传感器属性
+#end
+#src Performance counter properties
+#dst Windows 性能计数器属性
+#end
+#src Object name
+#dst 对象名称
+#end
+#src Instance name or index
+#dst 实例名称或索引
+#end
+#src Counter name
+#dst 计数器名称
+#end
+#src Enable dynamic mode
+#dst 启用动态模式
+#end
+#src Instance name
+#dst 实例名称
+#end
+#src Use instance index instead of name
+#dst 使用实例索引代替名称
+#end
+#src Overlay data sources
+#dst 叠加层数据源
+#end
+#src Setup
+#dst 设置
+#end
+#src Add
+#dst 添加
+#end
+#src Remove
+#dst 移除
+#end
+#src Ovelay editor
+#dst 叠加层编辑器
+#end
+#src Overlay properties
+#dst 叠加层属性
+#end
+#src Environment variables
+#dst 环境变量
+#end
+#src Refresh period, in milliseconds
+#dst 刷新周期（毫秒）
+#end
+#src Lock user settings
+#dst 锁定用户设置
+#end
+#src Master settings
+#dst 主渲染设置
+#end
+#src Embedded image
+#dst 嵌入图片
+#end
+#src Ping address
+#dst Ping 测试地址
+#end
+#src Select sprite
+#dst 选择精灵图
+#end
+#src Text tables
+#dst 文本表格
+#end
+#src Text table properties
+#dst 文本表格属性
+#end
+#src Value
+#dst 数值
+#end
+#src Cell size, in percents
+#dst 单元格大小（百分比）
+#end
+#src Cell alignment, in symbols
+#dst 单元格对齐（字符数）
+#end
+#src Table edit mode
+#dst 表格编辑模式
+#end
+#src lines
+#dst 按行
+#end
+#src cells
+#dst 按单元格
+#end
+#src Text table cell properties
+#dst 表格单元格属性
+#end
+#src Line name
+#dst 行名称
+#end
+#src Use custom line text color
+#dst 使用自定义行文字颜色
+#end
+#src Use custom cell text color
+#dst 使用自定义单元格文字颜色
+#end
+#src Cell data source
+#dst 单元格数据源
+#end
+#src Cell text
+#dst 单元格文本
+#end
+#src Add new text table cells
+#dst 添加新表格单元格
+#end
+#src Add cells to new line
+#dst 在新行添加单元格
+#end
+#src Add separator
+#dst 添加分隔符
+#end
+#src Overlay layers
+#dst 叠加层图层列表
+#end
+#src Dynamic color
+#dst 动态变色
+#end
+#src Min
+#dst 最小
+#end
+#src Max
+#dst 最大
+#end
+#src Preview
+#dst 预览
+#end
+#src Blend colors
+#dst 渐变混色
+#end
+#src Embed formula
+#dst 嵌入公式
+#end
+#src Internal HAL properties
+#dst 内置 HAL 硬件监控属性
+#end
+#src Enable low-level IO driver
+#dst 启用底层 IO 驱动
+#end
+#src Enable SMART monitoring
+#dst 启用硬盘 SMART 监控
+#end
+#src LibreHardwareMonitor sensor properties
+#dst LibreHardwareMonitor 传感器属性
+#end

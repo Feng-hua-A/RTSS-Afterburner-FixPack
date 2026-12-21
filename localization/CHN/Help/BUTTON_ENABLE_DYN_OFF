@@ -1,0 +1,2 @@
+自定义 Direct3D 支持 (Custom Direct3D support)
+针对极少数魔改 Direct3D 运行库的程序启用动态偏移检测，普通游戏保持关闭即可。

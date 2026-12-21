@@ -1,0 +1,10 @@
+# 强制 .bat 与 .ps1 保持 Windows CRLF 换行，防止 cmd.exe 解析异常
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.txt text eol=crlf
+*.md text eol=lf
+
+# RTSS 官方语言包为 GBK (CP936) 编码、皮肤为二进制 USF，标记为 binary 防止 Git 自动转码或改换行破坏
+localization/CHN/** binary
+localization/*.usf binary
+assets/*.png binary

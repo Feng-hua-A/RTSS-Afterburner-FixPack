@@ -1,0 +1,12 @@
+# 本机运行产生的个人配置备份（切勿提交到仓库）
+backups/
+
+# 本地打包产物
+dist/
+*.zip
+
+# 系统临时文件
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
