@@ -17,3 +17,4 @@
 - [scripts/build_release.ps1](scripts/build_release.ps1): Clean distributable ZIP builder excluding local backups and `.git`.
 - [localization/default_chn.usf](localization/default_chn.usf): Officially compiled Simplified Chinese Metro main-window skin (`Microsoft YaHei UI`, GDI pixel-hinted).
 - [localization/CHN/Description](localization/CHN/Description): Native RTSS GBK (Codepage 936) Simplified Chinese localization pack metadata.
+- [localization/AB_CHN/Translation/MSIAfterburner.exe/Dialogs](localization/AB_CHN/Translation/MSIAfterburner.exe/Dialogs): Complete MSI Afterburner 4.6.7 Simplified Chinese translation pack (892 entries across 19 files, filling all 629 missing/blank strings).

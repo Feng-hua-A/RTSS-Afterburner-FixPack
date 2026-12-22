@@ -1,0 +1,33 @@
+#src HDD%d usage
+#dst 硬盘%d 占用率
+#end
+#src HDD%d read rate
+#dst 硬盘%d 读取速度
+#end
+#src HDD%d write rate
+#dst 硬盘%d 写入速度
+#end
+#src MB/s
+#dst MB/s
+#end
+#src Free disk space C:
+#dst C 盘剩余空间
+#end
+#src GB
+#dst GB
+#end
+#src NET%d download rate
+#dst 网卡%d 下载速度
+#end
+#src NET%d upload rate
+#dst 网卡%d 上传速度
+#end
+#src KB/s
+#dst KB/s
+#end
+#src Counter
+#dst 计数器
+#end
+#src Counters exported to %s!
+#dst 计数器列表已导出至 %s！
+#end

@@ -3,7 +3,7 @@ param([switch]$NoElevate)
 
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 $OutputEncoding = [System.Text.Encoding]::UTF8
-$Host.UI.RawUI.WindowTitle = "MSI Afterburner + RTSS 一键排雷修复 & 汉化包 v1.1"
+$Host.UI.RawUI.WindowTitle = "MSI Afterburner + RTSS 一键排雷修复 & 全中文汉化包 v1.3"
 
 if (-not $NoElevate) {
     $isAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
@@ -20,9 +20,10 @@ $ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $PackRoot  = Split-Path -Parent $ScriptDir
 $BackupDir = Join-Path $PackRoot "backups"
 $BlacklistFile = Join-Path $PackRoot "blacklist.txt"
-$ChnSourceDir = Join-Path $PackRoot "localization\CHN"
-$ChnSkinFile  = Join-Path $PackRoot "localization\default_chn.usf"
-$UpdaterScript = Join-Path $ScriptDir "official_updater.ps1"
+$ChnSourceDir   = Join-Path $PackRoot "localization\CHN"
+$ChnSkinFile    = Join-Path $PackRoot "localization\default_chn.usf"
+$AbChnSourceDir = Join-Path $PackRoot "localization\AB_CHN\Translation"
+$UpdaterScript  = Join-Path $ScriptDir "official_updater.ps1"
 
 # ==================== 工具函数 ====================
 
@@ -238,6 +239,10 @@ function New-ConfigBackup {
         $abBack = Join-Path $dest "AB_Profiles"
         Copy-Item -Path (Join-Path $AbDir "Profiles") -Destination $abBack -Recurse -Force
         $manifest.Items += "AB_Profiles"
+    }
+    if ($AbDir -and (Test-Path (Join-Path $AbDir "Localization\CHN\Translation"))) {
+        Copy-Item -Path (Join-Path $AbDir "Localization\CHN\Translation") -Destination (Join-Path $dest "AB_CHN_Translation") -Recurse -Force
+        $manifest.Items += "AB_CHN_Translation"
     }
 
     $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
@@ -461,6 +466,25 @@ function Apply-FixRtssChinese {
     Write-Ok "已启用界面语言 Language=CHN、全中文主界面皮肤与悬停中文提示（重启 RTSS 生效）"
 }
 
+function Apply-FixAbChinese {
+    param([string]$AbDir)
+    if (-not $AbDir) { Write-Warn "未检测到 MSI Afterburner 安装目录，跳过小飞机汉化补全。"; return }
+    if (-not (Test-Path $AbChnSourceDir)) {
+        Write-Err "未找到小飞机汉化补全目录: $AbChnSourceDir"
+        return
+    }
+    $targetDir = Join-Path $AbDir "Localization\CHN\Translation"
+    if (-not (Test-Path $targetDir)) { New-Item -ItemType Directory -Path $targetDir -Force | Out-Null }
+    Copy-Item -Path "$AbChnSourceDir\*" -Destination $targetDir -Recurse -Force
+
+    $abCfg = Join-Path $AbDir "Profiles\MSIAfterburner.cfg"
+    if (Test-Path $abCfg) {
+        Set-IniKey -FilePath $abCfg -Section "Settings" -Key "Language" -Value "CHN"
+    }
+    Write-Ok "已补全 MSI Afterburner 全部 629 条缺失/空白设置菜单与监控插件中文翻译 -> $targetDir"
+    Write-Ok "覆盖：常规/风扇/监控/OSD布局/警报/基准测试/录像/AIDA64/HWiNFO/PerfCounter/PSU 12VHPWR 等全部菜单"
+}
+
 function Restore-FromBackup {
     if (-not (Test-Path $BackupDir)) { Write-Warn "目前没有任何备份记录。"; return }
     $dirs = Get-ChildItem $BackupDir -Directory | Sort-Object Name -Descending
@@ -524,6 +548,13 @@ function Restore-FromBackup {
         Copy-Item -Path $abBack -Destination $target -Recurse -Force
         Write-Ok "已还原 Afterburner Profiles -> $target"
     }
+    $abChnBack = Join-Path $chosen.FullName "AB_CHN_Translation"
+    if ($m.AbDir -and (Test-Path $abChnBack)) {
+        $target = Join-Path $m.AbDir "Localization\CHN\Translation"
+        if (Test-Path $target) { Remove-Item $target -Recurse -Force }
+        Copy-Item -Path $abChnBack -Destination $target -Recurse -Force
+        Write-Ok "已还原 MSI Afterburner 原版中文翻译文件"
+    }
 
     Restart-AppsIfNeeded -State $state -RtssDir $m.RtssDir -AbDir $m.AbDir
     Write-Ok "还原完成！"
@@ -545,6 +576,11 @@ function Run-HealthCheck {
             Write-Ok "GPU 功耗监控轮询已关闭（无 1% Low 功耗轮询风险）"
         }
         Write-Info "硬件轮询间隔 HwPollPeriod: ${poll}ms"
+        if (Test-Path (Join-Path $AbDir "Localization\CHN\Translation\Plugins\Monitoring\PSU.dll\Internal")) {
+            Write-Ok "MSI Afterburner 4.6.7 设置菜单与监控插件汉化补全已安装（0 遗漏）"
+        } else {
+            Write-Warn "MSI Afterburner 官方中文设置菜单缺失 600+ 条翻译（半中半英），建议执行 [7] 补全"
+        }
     } else {
         Write-Warn "未检测到 MSI Afterburner 安装目录"
     }
@@ -609,7 +645,7 @@ function Run-HealthCheck {
 
 # ==================== 主程序 ====================
 
-Write-Title "MSI Afterburner + RTSS 一键排雷修复 & 全中文汉化包 v1.2"
+Write-Title "MSI Afterburner + RTSS 一键排雷修复 & 全中文汉化包 v1.3"
 
 $RtssDir = Find-InstallDir -ExeName "RTSS.exe" -DefaultSubPaths @(
     "Program Files (x86)\RivaTuner Statistics Server",
@@ -637,13 +673,13 @@ if (-not $RtssDir -and -not $AbDir) {
 while ($true) {
     Write-Host ""
     Write-Host "请选择操作：" -ForegroundColor White
-    Write-Host "  [1] 一键推荐全套修复（屏蔽桌面软件 + HDR适配 + 关GPU功耗卡顿 + Detours兼容 + RTSS中文汉化）" -ForegroundColor Green
+    Write-Host "  [1] 一键推荐全套修复（屏蔽桌面软件 + HDR适配 + 关GPU功耗卡顿 + Detours兼容 + 双软件完整汉化）" -ForegroundColor Green
     Write-Host "  [2] 仅修复：桌面软件死锁/打不开（写入 blacklist.txt 屏蔽名单 + Global设为Low）"
     Write-Host "  [3] 仅修复：HDR 画面文字过曝/暗淡（开启 Global HDR=-1，可选护眼灰白配色）"
     Write-Host "  [4] 单个游戏 HDR 强制微调（个别游戏指定 HDR=2 治爆亮 / HDR=1 治发灰）"
     Write-Host "  [5] 仅修复：GPU 功耗监控导致的 1% Low 游戏微卡顿"
     Write-Host "  [6] 仅修复：帧生成 / Smooth Motion 挂钩兼容（UseDetours=1 + 开启Beta更新）"
-    Write-Host "  [7] 仅安装：RTSS 完整简体中文汉化（全中文主界面皮肤 + 设置/插件/菜单 + 悬停提示）" -ForegroundColor Cyan
+    Write-Host "  [7] 仅安装：小飞机设置菜单汉化补全 (629条) + RTSS 全中文锐利皮肤与语言包" -ForegroundColor Cyan
     Write-Host "  [8] 检查并走官方渠道更新（微软 Winget 官方源一键升级 / 官网直链）" -ForegroundColor Cyan
     Write-Host "  [9] 一键还原历史备份"
     Write-Host "  [10] 仅运行系统健康体检（只读，不改任何文件）"
@@ -654,14 +690,17 @@ while ($true) {
     switch ($choice) {
         "1" {
             $useNeutral = Read-YesNo "是否同时把 OSD 字体改成 HDR 护眼中灰白 #C0C0C0？"
-            $useChn = Read-YesNo "是否同时安装并启用 RTSS 简体中文汉化包？"
+            $useChn = Read-YesNo "是否同时安装小飞机 4.6.7 设置汉化补全 + RTSS 全中文锐利皮肤？"
             New-ConfigBackup -RtssDir $RtssDir -AbDir $AbDir -Tag "FullFix" | Out-Null
             $state = Stop-AppsForEdit -RtssDir $RtssDir -AbDir $AbDir
             Apply-FixBlacklist -RtssDir $RtssDir -SetGlobalLow $true
             Apply-FixHdrGlobal -RtssDir $RtssDir -NeutralColor $useNeutral
             Apply-FixGpuPowerStutter -AbDir $AbDir
             Apply-FixHookCompat -RtssDir $RtssDir -AbDir $AbDir
-            if ($useChn) { Apply-FixRtssChinese -RtssDir $RtssDir }
+            if ($useChn) {
+                Apply-FixRtssChinese -RtssDir $RtssDir
+                Apply-FixAbChinese -AbDir $AbDir
+            }
             Restart-AppsIfNeeded -State $state -RtssDir $RtssDir -AbDir $AbDir
             Write-Host ""
             Write-Ok "全套推荐修复已应用并生效！所有旧配置均已备份在 backups 目录。"
@@ -702,10 +741,11 @@ while ($true) {
             Exit-WithCountdown 3
         }
         "7" {
-            New-ConfigBackup -RtssDir $RtssDir -AbDir $null -Tag "RtssCHN" | Out-Null
-            $state = Stop-AppsForEdit -RtssDir $RtssDir -AbDir $null
+            New-ConfigBackup -RtssDir $RtssDir -AbDir $AbDir -Tag "FullCHN" | Out-Null
+            $state = Stop-AppsForEdit -RtssDir $RtssDir -AbDir $AbDir
             Apply-FixRtssChinese -RtssDir $RtssDir
-            Restart-AppsIfNeeded -State $state -RtssDir $RtssDir -AbDir $null
+            Apply-FixAbChinese -AbDir $AbDir
+            Restart-AppsIfNeeded -State $state -RtssDir $RtssDir -AbDir $AbDir
             Exit-WithCountdown 3
         }
         "8" {

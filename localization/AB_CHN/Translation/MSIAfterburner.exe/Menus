@@ -1,0 +1,69 @@
+#src Pause
+#dst 暂停
+#end
+#src Clear history
+#dst 清除历史纪录
+#end
+#src Show status
+#dst 状态显示
+#end
+#src Show profiler panel
+#dst 显示性能分析面板
+#end
+#src Log history to file
+#dst 日志文件保存到
+#end
+#src Always on top
+#dst 最前端显示
+#end
+#src Hide attached monitoring panel
+#dst 隐藏附带的监控面板
+#end
+#src Attach
+#dst 吸附主窗口
+#end
+#src Detach
+#dst 分离独立窗口
+#end
+#src Detach all
+#dst 全部分离
+#end
+#src Properties
+#dst 选项
+#end
+#src Mark minimum %s
+#dst 标记最小值 %s
+#end
+#src Mark maximum %s
+#dst 标记最大值 %s
+#end
+#src Remove all markers
+#dst 清除所有标记
+#end
+#src Remove selection
+#dst 取消选区
+#end
+#src Copy
+#dst 复制
+#end
+#src Show
+#dst 显示
+#end
+#src Profiles
+#dst 自定义设定
+#end
+#src Close
+#dst 关闭
+#end
+#src There are no profiles
+#dst 无自定义设定
+#end
+#src Select by type
+#dst 按类型选择
+#end
+#src Select by group
+#dst 按分组选择
+#end
+#src Reset order
+#dst 重置排列顺序
+#end

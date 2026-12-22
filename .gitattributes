@@ -4,7 +4,8 @@
 *.txt text eol=crlf
 *.md text eol=lf
 
-# RTSS 官方语言包为 GBK (CP936) 编码、皮肤为二进制 USF，标记为 binary 防止 Git 自动转码或改换行破坏
+# RTSS/Afterburner 官方语言包为 GBK (CP936) 编码、皮肤为二进制 USF，标记为 binary 防止 Git 自动转码或改换行破坏
 localization/CHN/** binary
+localization/AB_CHN/** binary
 localization/*.usf binary
 assets/*.png binary

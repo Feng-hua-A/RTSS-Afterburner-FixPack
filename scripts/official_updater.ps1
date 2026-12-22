@@ -80,6 +80,9 @@ function Backup-BeforeUpgrade([string]$RtssDir, [string]$AbDir) {
     if ($AbDir -and (Test-Path (Join-Path $AbDir "Profiles"))) {
         Copy-Item -Path (Join-Path $AbDir "Profiles") -Destination (Join-Path $dest "AB_Profiles") -Recurse -Force
     }
+    if ($AbDir -and (Test-Path (Join-Path $AbDir "Localization\CHN\Translation"))) {
+        Copy-Item -Path (Join-Path $AbDir "Localization\CHN\Translation") -Destination (Join-Path $dest "AB_CHN_Translation") -Recurse -Force
+    }
     Write-Ok "升级前已自动备份全部配置与汉化包 -> $dest"
     return $dest
 }
@@ -131,6 +134,13 @@ function Invoke-SafeWingetInstall([string]$PackageId, [string]$Label, [string]$R
     }
 
     $newAbDir = Find-AppDir "MSIAfterburner.exe" @("Program Files (x86)\MSI Afterburner", "Program Files\MSI Afterburner")
+    if ($newAbDir -and (Test-Path (Join-Path $bak "AB_CHN_Translation"))) {
+        $abChnDst = Join-Path $newAbDir "Localization\CHN\Translation"
+        if (-not (Test-Path (Join-Path $abChnDst "Plugins\Monitoring\PSU.dll\Internal"))) {
+            Copy-Item -Path (Join-Path $bak "AB_CHN_Translation\*") -Destination $abChnDst -Recurse -Force
+            Write-Ok "已自动补回 MSI Afterburner 完整设置菜单汉化包"
+        }
+    }
     if ($abWas -and $newAbDir -and (Test-Path (Join-Path $newAbDir "MSIAfterburner.exe"))) {
         Start-Process -FilePath (Join-Path $newAbDir "MSIAfterburner.exe") -ArgumentList "/m"
         Start-Sleep -Milliseconds 1200

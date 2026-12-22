@@ -1,0 +1,105 @@
+#src PSU 12V voltage
+#dst 电源 12V 电压
+#end
+#src PSU 12V current
+#dst 电源 12V 电流
+#end
+#src PSU 12V1 voltage
+#dst 电源 12V1 电压
+#end
+#src PSU 12V1 current
+#dst 电源 12V1 电流
+#end
+#src PSU 12V2 voltage
+#dst 电源 12V2 电压
+#end
+#src PSU 12V2 current
+#dst 电源 12V2 电流
+#end
+#src PSU 12V3 voltage
+#dst 电源 12V3 电压
+#end
+#src PSU 12V3 current
+#dst 电源 12V3 电流
+#end
+#src PSU 12V4 voltage
+#dst 电源 12V4 电压
+#end
+#src PSU 12V4 current
+#dst 电源 12V4 电流
+#end
+#src PSU 12V5 voltage
+#dst 电源 12V5 电压
+#end
+#src PSU 12V5 current
+#dst 电源 12V5 电流
+#end
+#src PSU 5V voltage
+#dst 电源 5V 电压
+#end
+#src PSU 5V current
+#dst 电源 5V 电流
+#end
+#src PSU 3.3V voltage
+#dst 电源 3.3V 电压
+#end
+#src PSU 3.3V current
+#dst 电源 3.3V 电流
+#end
+#src PSU power
+#dst 电源总功耗
+#end
+#src PSU efficiency
+#dst 电源转换效率
+#end
+#src PSU temperature
+#dst 电源温度
+#end
+#src PSU fan speed
+#dst 电源风扇转速
+#end
+#src PSU 12VHPWR1_1 current
+#dst 12VHPWR1 针脚 1 电流
+#end
+#src PSU 12VHPWR1_2 current
+#dst 12VHPWR1 针脚 2 电流
+#end
+#src PSU 12VHPWR1_3 current
+#dst 12VHPWR1 针脚 3 电流
+#end
+#src PSU 12VHPWR1_4 current
+#dst 12VHPWR1 针脚 4 电流
+#end
+#src PSU 12VHPWR1_5 current
+#dst 12VHPWR1 针脚 5 电流
+#end
+#src PSU 12VHPWR1_6 current
+#dst 12VHPWR1 针脚 6 电流
+#end
+#src PSU 12VHPWR2_1 current
+#dst 12VHPWR2 针脚 1 电流
+#end
+#src PSU 12VHPWR2_2 current
+#dst 12VHPWR2 针脚 2 电流
+#end
+#src PSU 12VHPWR2_3 current
+#dst 12VHPWR2 针脚 3 电流
+#end
+#src PSU 12VHPWR2_4 current
+#dst 12VHPWR2 针脚 4 电流
+#end
+#src PSU 12VHPWR2_5 current
+#dst 12VHPWR2 针脚 5 电流
+#end
+#src PSU 12VHPWR2_6 current
+#dst 12VHPWR2 针脚 6 电流
+#end
+#src PSU 12VHPWR1 alarm
+#dst 12VHPWR1 供电异常警报
+#end
+#src PSU 12VHPWR2 alarm
+#dst 12VHPWR2 供电异常警报
+#end
+#src Enable MSI GPU Safeguard+
+#dst 启用微星 GPU Safeguard+ 供电保护
+#end

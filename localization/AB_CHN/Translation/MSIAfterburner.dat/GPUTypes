@@ -1,0 +1,9 @@
+#src standard
+#dst 标准版
+#end
+#src boost edition
+#dst Boost 加速版
+#end
+#src GHz edition
+#dst GHz 高频版
+#end

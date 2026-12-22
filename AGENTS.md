@@ -25,6 +25,7 @@
 │   ├── emergency_unlock.ps1     # Wait Chain 扫描 Access_Hook 死锁解锁 + 拉回 (-32000,-32000) 屏幕外窗口
 │   └── build_release.ps1        # 打包纯净 Release ZIP（排除 backups/、.git/ 与打包脚本自身）
 ├── localization/
+│   ├── AB_CHN/                  # MSI Afterburner 4.6.7 补全简体中文语言包（892 条 0 遗漏，#src CP1252 / #dst GBK）
 │   ├── CHN/                     # RTSS 官方原生简体中文语言包（GBK / Codepage 936）
 │   └── default_chn.usf          # RTSS 官方 SDK 编译的锐利全中文主界面皮肤
 ├── assets/                      # README 展示图与实锤证据图
@@ -44,9 +45,9 @@
    - 无 BOM 的 UTF-8 会被 Windows PowerShell 5.1 按 GBK 解析导致中文报错。
    - 禁止在双引号字符串内使用中文弯引号 `“` `”`（PS 5.1 会误判为字符串结束符），请改用 `「」`。
    - `Add-Type` 内联 C# 必须遵守 **C# 5 语法**（用 `string.Format(...)`，禁止 `$""` 插值和 `?.` 运算符）。
-3. **`localization/CHN/**` 必须为 GBK（Codepage 936，无 BOM）**：
-   - RTSS 原生 `CLocalizationManager` 按 `Description` 中的 `Codepage = 936` 读取 `#src / #dst / #end`。
-   - `#src` 必须与 RTSS 原版英文逐字符一致（包含上游原有拼写如 `Enable framerate limter`、`Ovelay editor`），不可擅自“纠正” `#src`。
+3. **`localization/CHN/**` 与 `localization/AB_CHN/**` 必须为 GBK（Codepage 936，无 BOM）**：
+   - RTSS / Afterburner 原生 `CLocalizationManager` 按 `Description` 中的 `Codepage = 936` 读取 `#src / #dst / #end`。
+   - `#src` 必须与原版英文逐字节一致（包含上游原有拼写如 `Enable framerate limter`、`Overclocking is disabled due to debug mod`，以及温度符号 `°` 在 `#src` 中为单字节 `0xB0`），不可擅自“纠正” `#src`。
 4. **交互规范**：
    - 所有是非确认必须统一使用 `Read-YesNo`（严格要求输入 `y` 或 `n`，不混用空回车默认是/否）。
    - 执行完实际操作后统一调用倒计时自动退出，避免卡在无效菜单。

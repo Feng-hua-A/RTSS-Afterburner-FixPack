@@ -1,0 +1,798 @@
+#src Failed to compile %s skin!
+#dst 无法组成 %s 皮肤!
+#end
+#src %s skin has been successfully compiled!
+#dst 皮肤 %s 已成功编译！
+#end
+#src %s skin has been successfully decompiled!
+#dst %s 皮肤已成功解开
+#end
+#src Failed to decompile %s skin!
+#dst 无法解开 %s 皮肤!
+#end
+#src Failed to load %s skin!
+#dst 无法加载 %s 皮肤!
+#end
+#src Failed to load %s.sys driver!
+#dst 无法加载 %s.sys 驱动程序!
+#end
+#src This application is designed to use %s.sys driver v%d.%d. Different version of driver is installed and in use now. It is strongly recommended to close all applications using this driver and restart this application to allow correct driver version usage, otherwise it may function improperly.
+#dst 本软件是设计成使用 %s.sys 驱动程序 v%d.%d. 不同版本的驱动程序已被安装并使用中，强烈建议关闭所有使用此驱动程序的应该软件，并重新开启本软件来使用正确的驱动程序版本，否则可能造成功能失常。
+#end
+#src Some of MSI Afterburner components are expired, missing or corrupted!
+#dst 某些 MSI Afterburner 的组件已经过期、遗失或损毁!
+#end
+#src Failed to load %s skin, reverting to default skin!
+#dst 无法载 %s 皮肤, 返回使用预设皮肤!
+#end
+#src Unsupported %s skin file format!
+#dst 不支持的 %s 皮肤文件格式!
+#end
+#src Your current system state has been used to build Hardware Emulation Layer. The application will function through HEL after the next restart.
+#dst 你目前的系统状态已被设定成使用硬件仿真层(Hardware Emulation Layer)，本软件会在重启后在HEL上执行
+#end
+#src I2C dump has been saved to the application folder.
+#dst I2C 转储文件已经储存在应用软件目录
+#end
+#src Failed to save I2C dump to the application folder.
+#dst 无法储存I2C转储文件到软件目录
+#end
+#src Failed to initialize main window with %s skin, reverting to default skin!
+#dst 无法初使化 %s 皮肤的主窗口，返回默认皮肤
+#end
+#src Failed to initialize main window!
+#dst 无法初使化主窗口
+#end
+#src Sorry, the fan speed curve you've defined doesn't appear to be valid! It is not allowed to define a curve causing fan speed to decrease with increasing temperature!
+#dst 抱歉! 你所设定的风扇转速曲线并不正确，它不允许在较高的温度下定义较低的风扇转速
+#end
+#src GPU%d : %s
+#dst GPU%d : %s
+#end
+#src GPU%d
+#dst GPU%d
+#end
+#src Emulated %s on %s GPU
+#dst 模拟 %s 在GPU %s
+#end
+#src %s on %s GPU
+#dst %s 在 GPU %s
+#end
+#src %-20s : %s
+#dst %-20s : %s
+#end
+#src Display device
+#dst 显示适配器
+#end
+#src Display driver
+#dst 显示适配器驱动程序
+#end
+#src %dMB
+#dst %dMB
+#end
+#src On-board memory
+#dst 显示适配器板载显存
+#end
+#src BIOS
+#dst BIOS
+#end
+#src GUID
+#dst GUID
+#end
+#src master
+#dst 主要
+#end
+#src synchronized with master
+#dst 与主要显示芯片同步
+#end
+#src Multi-GPU role
+#dst 多重GPU配置
+#end
+#src OSD
+#dst OSD
+#end
+#src LCD
+#dst LCD
+#end
+#src tray
+#dst 系统栏
+#end
+#src Select a graph to access graph properties
+#dst 选择一个图表来存取图表内容
+#end
+#src %s graph properties
+#dst 图表内容<%s>
+#end
+#src Tick checkmark to activate the graph and access graph properties
+#dst 勾选选项来启动图表并存取图表内容
+#end
+#src Updating %d graph(s) with %d ms period, polling time : %.3f ms, GUI time : %.3f ms
+#dst 刷新 %d 图表每 %d 毫秒，存取间隔: %.3f 毫秒，图形接口时间: %.3f 毫秒
+#end
+#src Updating fan speed(s) with %d ms period, update time : %.3f ms
+#dst 刷新风扇转速每 %d 毫秒，刷新间隔: %.3f 毫秒
+#end
+#src Bitmap cache flushed
+#dst 位图缓存更新
+#end
+#src Tip: MSI Afterburner is currently minimized to system tray area. You may click its' tray icon to bring MSI Afterburner window to top.
+#dst 提示: MSI Afterburner目前最小化到系统栏，你可以点选系统栏图标来放大MSI Afterburner窗口到最上层
+#end
+#src Failed to restore main window DIB cache!
+#dst 无法回复主窗口 DIB 缓存
+#end
+#src MSI Afterburner properties
+#dst MSI Afterburner设定
+#end
+#src The changes you've made will be applied after restarting MSI Afterburner.  Do you want to restart it now?
+#dst 所做的更改将在重启 MSI Afterburner 后生效，是否立即重启？
+#end
+#src On-Screen Display server
+#dst OSD 服务器
+#end
+#src Active client(s)
+#dst 已启动客户端
+#end
+#src server is not loaded
+#dst 服务器未加载
+#end
+#src not detected
+#dst 未侦测到
+#end
+#src Active 3D process
+#dst 已启动的3D程序
+#end
+#src Additional server process has been loaded for the first time. The server is automatically loaded by MSI Afterburner as soon as you enable the functionality depending on it. Such functionality includes but not limited to automatic profiles management, screen capture, framerate monitoring and On-Screen Display rendering. When the server is loaded, you may check which MSI Afterburner modules are connected to it as the clients by clicking <i> button.
+#dst 额外的服务器程首度被加载，只要启动此功能，服务器会自动被MSI Afterburner加载。已功能包括但不限于: 自动设定值管理、FPS监控和OSD显示。当服务器被加载，你可以按<i>按钮检查有哪些MSI Afterburner模块被加载。
+#end
+#src Profile %d applied
+#dst 应用设定值 %d
+#end
+#src Profile %d loaded
+#dst 加载设定值 %d
+#end
+#src Profile %d deleted
+#dst 删除设定值 %d
+#end
+#src Profile %d saved
+#dst 储存设定值 %d
+#end
+#src GPU%d selected
+#dst GPU %d 已选定
+#end
+#src MSI Afterburner%s hardware monitor
+#dst MSI Afterburner%s 硬件监控
+#end
+#src framerate monitoring module
+#dst 帧率监控模块
+#end
+#src On-Screen Display module
+#dst OSD 模块
+#end
+#src automatic profiles manager
+#dst 自动设定值管理
+#end
+#src screen capture module
+#dst 屏幕抓图模块
+#end
+#src You've activated user defined software automatic fan control mode for the first time. Please take a note that you can redefine the fan speed curve for this mode via advanced MSI Afterburner properties. Do you want to go to advanced properties and edit the curve right now?
+#dst 你已首度启动用户自定软件自动风扇控制模式，请注意你可以在进阶MSI Afterburner设定下重新定义风扇转速图表，你要现在前往进阶设定并编辑图表吗?
+#end
+#src Warning! You are trying to display too many text information in the On-Screen Display. Displayed text will be truncated causing some information to be lost, it is recommended to disable On-Screen Display output for some unnecessary hardware monitoring graphs. Do you want to do it right now?
+#dst 警告!你正试着在OSD显示太多文字信息，显示的文字会被截短，造成部分信息流失。建议在OSD上关闭某些不必要的硬件监控信息，你要现在做吗?
+#end
+#src in %s
+#dst 在%s
+#end
+#src Not assigned
+#dst 不指定
+#end
+#src empty
+#dst 未定义
+#end
+#src Graph
+#dst 图表
+#end
+#src Properties
+#dst 设定
+#end
+#src Min
+#dst 最低
+#end
+#src Max
+#dst 最高
+#end
+#src About %s
+#dst 关于 %s
+#end
+#src expires on %s
+#dst 在 %s 过期
+#end
+#src Hardware monitor is paused
+#dst 硬件监控已暂停
+#end
+#src %s localization creator
+#dst %s 语言汉化作者
+#end
+#src MSI Afterburner %s localization feedback
+#dst MSI Afterburner %s 语言汉化回应
+#end
+#src Profiles modification locked
+#dst 自定义设定修改锁定
+#end
+#src Profiles modification unlocked
+#dst 自定义设定修改解锁
+#end
+#src Resource file copy has been successfully saved to %s!
+#dst 资源文件复制已成功储存至 %s!
+#end
+#src Failed to save resource file copy to %s!
+#dst 无法储存数据文件复制到 %s!
+#end
+#src Log session started
+#dst 日志记录运行中
+#end
+#src Log session terminated due to write failure
+#dst 由于写入失败日志记录终止
+#end
+#src Log session terminated due to user request
+#dst 由于用户原因日志记录终止
+#end
+#src Log session terminated due to log size overflow
+#dst 由于数据溢出日志记录终止
+#end
+#src Logging to %s (%I64u bytes)
+#dst 记录到 %s (%I64u bytes)
+#end
+#src RivaTuner hardware monitoring log files (*.hml)|*.hml|All files (*.*)|*.*||
+#dst RivaTuner的硬件监控日志记录文件 (*.hml)|*.hml|All files (*.*)|*.*||
+#end
+#src compiled on %d-%m-%Y %H:%M:%S
+#dst 编制  %d-%m-%Y %H:%M:%S
+#end
+#src Voltage defaults captured
+#dst 获取默认电压
+#end
+#src Failed to initialize hotkey handler, global hotkeys will not function properly!
+#dst 自定义热键无法初始化失败,全局热键将无法使用!
+#end
+#src Please select target folder for screen capture
+#dst 请选择目标文件夹保存截图.
+#end
+#src CTaskSchedulerInterface::%s failed with error code %d!
+#dst CTaskSchedulerInterface::&s 加载失败错误代码 %d!
+#end
+#src Beta %d
+#dst 测试 %d
+#end
+#src On-Screen Display Server is blocked
+#dst OSD服务器被阻止
+#end
+#src Screenshot captured
+#dst 截图
+#end
+#src Please select target folder for video capture
+#dst 请为视频录制选择目录文件夹
+#end
+#src video capture module
+#dst 视频录制模块
+#end
+#src %d%% quality
+#dst %d%% 画质
+#end
+#src Framerate %d FPS
+#dst 帧率 %d FPS
+#end
+#src External profile applied
+#dst 应用外部配置文件
+#end
+#src There is no new version available at this time. Currently installed version is up to date.
+#dst 现在没有可以更新的版本.目前已安装了最新版本.
+#end
+#src MSI Afterburner v%s is available for download. Do you want to open the download page now?
+#dst MSI Afterburner V%s 现在可供下载.是否想跳转到下载页面?
+#end
+#src Cannot retrieve update information from the update server!
+#dst 无法获取更新服务器上的更新信息!
+#end
+#src Cannot establish connection with the update server!
+#dst 无法连接到更新服务器!
+#end
+#src cannot open internet connection
+#dst 无法连接到网络
+#end
+#src cannot open server connection
+#dst 无法连接到服务器
+#end
+#src cannot open HTTP request
+#dst 无法返回HTTP请求
+#end
+#src cannot send HTTP request
+#dst 无法发送HTTP请求
+#end
+#src cannot query HTTP info
+#dst 无法查询HTTP信息
+#end
+#src proxy authentification required
+#dst 认证代理需求
+#end
+#src cannot read file
+#dst 无法读取文件
+#end
+#src unknown reason %d
+#dst 未知原因 %d
+#end
+#src Reason : %s, error code %d
+#dst 原因: %s,错误代码 %d
+#end
+#src Last checked on %A, %B %d, %Y, %H:%M:%S
+#dst 最后检查在 %A, %B %d, %Y, %H:%M:%S
+#end
+#src Warning! This version expires on %A, %B %d, %Y, %H:%M:%S!
+#dst 警告!这个版本将在 %A, %B %d, %Y, %H:%M:%S 后过期!
+#end
+#src MPNG compression
+#dst MPNG 压缩
+#end
+#src Clock limits have been extended. Please reboot the PC in order to apply the changes.
+#dst 频率限制已扩展，请重启电脑以使更改生效。
+#end
+#src Clock limits have been restored. Please reboot the PC in order to apply the changes.
+#dst 频率限制已还原，请重启电脑以使更改生效。
+#end
+#src It is strongly recommended to reboot the PC in order to detect default settings properly. Do you want to reboot it right now? Answer NO to detect default settings without rebooting the PC.
+#dst 强烈建议重启电脑以正确检测默认硬件参数，是否立即重启？选「否」将不重启直接检测。
+#end
+#src Framerate limit %d FPS
+#dst 帧率上限 %d FPS
+#end
+#src %d FPS
+#dst %d FPS
+#end
+#src Framerate limit disabled
+#dst 已关闭帧率限制
+#end
+#src Power limit %s
+#dst 功耗限制 %s
+#end
+#src VFW compression : %s
+#dst VFW 压缩：%s
+#end
+#src not configured
+#dst 未配置
+#end
+#src Please configure VFW compression or select different video format.
+#dst 请先配置 VFW 压缩参数，或更换其他视频格式。
+#end
+#src Assigned hotkeys
+#dst 已分配的快捷键
+#end
+#src Profile 1
+#dst 配置文件 1
+#end
+#src Profile 2
+#dst 配置文件 2
+#end
+#src Profile 3
+#dst 配置文件 3
+#end
+#src Profile 4
+#dst 配置文件 4
+#end
+#src Profile 5
+#dst 配置文件 5
+#end
+#src Toggle OSD
+#dst 切换显示/隐藏 OSD
+#end
+#src Show OSD
+#dst 显示 OSD
+#end
+#src Hide OSD
+#dst 隐藏 OSD
+#end
+#src Block OSD Server
+#dst 阻止 OSD 服务器
+#end
+#src Capture screenshot
+#dst 屏幕截图
+#end
+#src Capture video
+#dst 录制视频
+#end
+#src Push-To-Talk 1
+#dst 按键说话 1
+#end
+#src Push-To-Talk 2
+#dst 按键说话 2
+#end
+#src VDDC controller
+#dst VDDC 电压控制器
+#end
+#src MVDDC controller
+#dst MVDDC 显存电压控制器
+#end
+#src AUX controller
+#dst AUX 辅助电压控制器
+#end
+#src %s on I2C bus %d, device %02Xh
+#dst %s（I2C 总线 %d，设备 %02Xh）
+#end
+#src The changes you've made will be applied after rebooting the PC.  Do you want to reboot it now?
+#dst 所做的更改将在重启电脑后生效，是否立即重启？
+#end
+#src Registry key
+#dst 注册表键
+#end
+#src Path
+#dst 路径
+#end
+#src %SERVERPRODUCTNAME% installation has been detected. It will be able to provide additional functionality to %PRODUCTNAME% after restarting the application.  Do you want to restart it now?
+#dst 检测到已安装 %SERVERPRODUCTNAME%，重启程序后即可为 %PRODUCTNAME% 提供屏幕监控等扩展功能，是否立即重启？
+#end
+#src Version
+#dst 版本
+#end
+#src Audio Video Interleave AVI
+#dst AVI 音视频容器
+#end
+#src Matroska MKV
+#dst MKV 音视频容器
+#end
+#src external plugin : %s
+#dst 外部插件：%s
+#end
+#src Please configure external plugin or select different video format.
+#dst 请先配置外部编码插件，或选择其他视频格式。
+#end
+#src This video format is not compatible with AVI container. Please select different video or container format.
+#dst 当前视频编码格式与 AVI 容器不兼容，请更换编码格式或改用 MKV 容器。
+#end
+#src CPU
+#dst 处理器 (CPU)
+#end
+#src Model
+#dst 型号
+#end
+#src Logical cores
+#dst 逻辑核心数
+#end
+#src %s family %X, model %X, stepping %X
+#dst %s 家族 %X，型号 %X，步进 %X
+#end
+#src CPUID
+#dst CPUID
+#end
+#src %d癈
+#dst %d°C
+#end
+#src Tjmax
+#dst 最高结温 (Tjmax)
+#end
+#src Prerecord video
+#dst 视频预录制
+#end
+#src graph
+#dst 图表
+#end
+#src Reason: failed to load %s
+#dst 原因：加载 %s 失败
+#end
+#src Profile 6
+#dst 配置文件 6
+#end
+#src Profile 7
+#dst 配置文件 7
+#end
+#src Profile 8
+#dst 配置文件 8
+#end
+#src Profile 9
+#dst 配置文件 9
+#end
+#src Profile 0
+#dst 配置文件 0
+#end
+#src Processing skins...
+#dst 正在处理皮肤...
+#end
+#src Processing skin %d of %d
+#dst 正在处理皮肤 %d / %d
+#end
+#src Skin scaling %d%%
+#dst 皮肤缩放 %d%%
+#end
+#src Cannot find any hardware monitoring log sessions in this file! The file is not hardware monitoring log file or it is corrupted.
+#dst 此文件中未找到任何硬件监控日志记录！文件格式不正确或已损坏。
+#end
+#src Log session
+#dst 日志会话
+#end
+#src Hardware
+#dst 硬件
+#end
+#src Monitoring history
+#dst 监控历史记录
+#end
+#src Monitoring history - precaching
+#dst 监控历史记录 - 正在预缓存
+#end
+#src Monitoring history - loading %d%%
+#dst 监控历史记录 - 正在加载 %d%%
+#end
+#src Cannot find selected session in log file, probably the file has been changed! Do you want to refresh sessions list now?
+#dst 日志文件中找不到所选会话，文件可能已被修改，是否刷新列表？
+#end
+#src Subsession
+#dst 子会话
+#end
+#src third party
+#dst 第三方
+#end
+#src There is no Logitech LCD device connected
+#dst 未检测到已连接的罗技 LCD 设备
+#end
+#src on-die
+#dst 片内集成
+#end
+#src Voltage/Frequency curve editor
+#dst 电压/频率曲线编辑器
+#end
+#src Connection to GPU%d lost
+#dst 与 GPU%d 失去连接
+#end
+#src Begin FPS recording
+#dst 开始帧率基准记录
+#end
+#src End FPS recording
+#dst 结束帧率基准记录
+#end
+#src benchmark module
+#dst 基准测试模块
+#end
+#src Text files (*.txt)|*.hml|All files (*.*)|*.*||
+#dst 监控日志文件 (*.txt;*.hml)|*.hml|所有文件 (*.*)|*.*||
+#end
+#src alarm
+#dst 警报
+#end
+#src Alarm threshold reached on <%s>, alarm time %dms!
+#dst <%s> 达到警报阈值，持续时间 %d 毫秒！
+#end
+#src AUX2 controller
+#dst AUX2 辅助电压控制器
+#end
+#src internal
+#dst 内置
+#end
+#src Opacity %d%%
+#dst 不透明度 %d%%
+#end
+#src Please enter integer value in %d-%d range!
+#dst 请输入 %d 到 %d 之间的整数！
+#end
+#src Colors library
+#dst 配色库
+#end
+#src Alignments library
+#dst 对齐方案库
+#end
+#src Sizes library
+#dst 字号库
+#end
+#src Value alignment
+#dst 数值对齐
+#end
+#src Units alignment
+#dst 单位对齐
+#end
+#src Group color
+#dst 分组颜色
+#end
+#src Value color
+#dst 数值颜色
+#end
+#src Alarm color
+#dst 警报颜色
+#end
+#src Units color
+#dst 单位颜色
+#end
+#src Graph color
+#dst 图表颜色
+#end
+#src Index size
+#dst 序号字号
+#end
+#src Value size
+#dst 数值字号
+#end
+#src Units size
+#dst 单位字号
+#end
+#src Graph text size
+#dst 图表文字字号
+#end
+#src <undefined>
+#dst <未定义>
+#end
+#src Color %d
+#dst 颜色 %d
+#end
+#src Alignment %d
+#dst 对齐 %d
+#end
+#src %d chars, left
+#dst %d 字符，左对齐
+#end
+#src %d chars, right
+#dst %d 字符，右对齐
+#end
+#src Size %d
+#dst 字号 %d
+#end
+#src %d%% subscript
+#dst %d%% 下标
+#end
+#src %d%% superscript
+#dst %d%% 上标
+#end
+#src <default>
+#dst <默认>
+#end
+#src <any item>
+#dst <任意项>
+#end
+#src %d fixed chars, left
+#dst %d 固定字符，左对齐
+#end
+#src %d fixed chars, right
+#dst %d 固定字符，右对齐
+#end
+#src Separators
+#dst 分隔符
+#end
+#src Group name
+#dst 分组名称
+#end
+#src Group data
+#dst 分组数据
+#end
+#src Group size
+#dst 分组大小
+#end
+#src Edit color
+#dst 编辑颜色
+#end
+#src Edit alignment
+#dst 编辑对齐
+#end
+#src Edit size
+#dst 编辑字号
+#end
+#src Width
+#dst 宽度
+#end
+#src Height
+#dst 高度
+#end
+#src Margin
+#dst 边距
+#end
+#src Style
+#dst 样式
+#end
+#src Label
+#dst 标签
+#end
+#src Predefined applications
+#dst 预设快捷操作
+#end
+#src Miscellaneous
+#dst 其他杂项
+#end
+#src Executable files (*.exe)|*.exe|All files (*.*)|*.*||
+#dst 可执行文件 (*.exe)|*.exe|所有文件 (*.*)|*.*||
+#end
+#src Prolog
+#dst 前置内容 (Prolog)
+#end
+#src Epilog
+#dst 后置内容 (Epilog)
+#end
+#src Group separator
+#dst 分组分隔符
+#end
+#src Graph separator
+#dst 图表分隔符
+#end
+#src Overclocking is disabled due to debug mode
+#dst 调试模式下已禁用超频
+#end
+#src Graph style
+#dst 图表样式
+#end
+#src diagram
+#dst 柱状图
+#end
+#src barchart
+#dst 条形图
+#end
+#src There is no description available for this plugin
+#dst 此插件暂无说明
+#end
+#src Warning! Applied hardware monitoring plugin settings cannot be canceled. It is recommended to apply hardware monitoring settings, otherwise it will be corrected after restarting application according to changed plugin settings. Do you want to apply hardware monitoring settings now?
+#dst 警告！已应用的硬件监控插件设置无法撤销。建议现在立即应用硬件监控设置，否则将在重启程序后按新插件配置自动修正。是否立即应用？
+#end
+#src External profile loaded
+#dst 已加载外部配置文件
+#end
+#src [apply to all]
+#dst [应用到全部]
+#end
+#src [apply to selected]
+#dst [应用到所选项]
+#end
+#src System color %d
+#dst 系统配色 %d
+#end
+#src System size %d
+#dst 系统字号 %d
+#end
+#src top
+#dst 顶部
+#end
+#src embedded
+#dst 内嵌
+#end
+#src bottom
+#dst 底部
+#end
+#src Graph placement
+#dst 图表位置
+#end
+#src Width (embedded)
+#dst 宽度（内嵌）
+#end
+#src Top graphs
+#dst 顶部图表
+#end
+#src Text
+#dst 文本
+#end
+#src Bottom graphs
+#dst 底部图表
+#end
+#src Toggle limiter
+#dst 切换限帧开关
+#end
+#src Enable limiter
+#dst 开启限帧
+#end
+#src Disable limiter
+#dst 关闭限帧
+#end
+#src CPU%d
+#dst CPU%d
+#end
+#src package %d, core %d
+#dst 封装 %d，核心 %d
+#end
+#src Bitmap files (*.bmp)|*.bmp||
+#dst 位图文件 (*.bmp)|*.bmp||
+#end
+#src Multiple graphs properties
+#dst 批量图表属性
+#end
+#src MSI Afterburner properties - saving %d%%
+#dst MSI Afterburner 属性 - 正在保存 %d%%
+#end
+#src process monitoring module
+#dst 进程监控模块
+#end
+#src Sorry, the fan speed curve you've defined doesn't appear to be valid! Fan control firmware doesn't support more than %d fan curve nodes!
+#dst 抱歉，你设置的风扇转速曲线无效！显卡风扇固件最多只支持 %d 个曲线节点！
+#end
+#src Do you really want to hide "%s"? Device will no longer be accessible for selection after application restart.\n\nPlease take a note that you may show all previously hidden devices by holding <Ctrl> pressed during application start.
+#dst 确定要隐藏「%s」吗？重启程序后该设备将不再出现在选择列表中。\n\n提示：启动程序时按住 <Ctrl> 键可重新显示所有已隐藏的设备。
+#end

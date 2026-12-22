@@ -1,0 +1,435 @@
+#src GPU temperature
+#dst GPU温度
+#end
+#src GPU%d temperature
+#dst GPU%d温度
+#end
+#src GPU voltage
+#dst GPU电压
+#end
+#src GPU%d voltage
+#dst GPU%d电压
+#end
+#src PCB temperature
+#dst PCB温度
+#end
+#src PCB%d temperature
+#dst PCB%d温度
+#end
+#src Fan speed
+#dst 风扇转速
+#end
+#src GPU%d fan speed
+#dst GPU%d风扇转速
+#end
+#src Core clock
+#dst 核心频率
+#end
+#src GPU%d core clock
+#dst GPU%d核心频率
+#end
+#src Shader clock
+#dst 渲染器频率
+#end
+#src GPU%d shader clock
+#dst GPU%d渲染器频率
+#end
+#src Memory clock
+#dst 显存频率
+#end
+#src GPU%d memory clock
+#dst GPU%d显存频率
+#end
+#src GPU usage
+#dst GPU使用率
+#end
+#src GPU%d usage
+#dst GPU%d使用率
+#end
+#src Framerate
+#dst 帧率
+#end
+#src Memory usage
+#dst 显存使用率
+#end
+#src GPU%d memory usage
+#dst GPU%d显存使用率
+#end
+#src Memory usage \ process
+#dst 进程显存占用
+#end
+#src GPU%d memory usage \ process
+#dst GPU%d 进程显存占用
+#end
+#src 癈
+#dst 度
+#end
+#src V
+#dst V
+#end
+#src MHz
+#dst Mhz
+#end
+#src MB
+#dst MB
+#end
+#src FPS
+#dst FPS
+#end
+#src %dMHz
+#dst %dMHz
+#end
+#src %d%%
+#dst %d%%
+#end
+#src %.3fV
+#dst %.3fV
+#end
+#src %+.3fV
+#dst %+.3fV
+#end
+#src Auto
+#dst 自动
+#end
+#src Aux voltage
+#dst 辅助电压
+#end
+#src GPU%d aux voltage
+#dst GPU%d辅助电压
+#end
+#src Memory voltage
+#dst 显存电压
+#end
+#src GPU%d memory voltage
+#dst GPU%d显存电压
+#end
+#src Fan tachometer
+#dst 风扇转速表
+#end
+#src GPU%d fan tachometer
+#dst GPU%d风扇转速表
+#end
+#src RPM
+#dst 转速
+#end
+#src Memory temperature
+#dst 显存温度
+#end
+#src GPU%d memory temperature
+#dst GPU%d 显存温度
+#end
+#src VRM temperature
+#dst 供电温度
+#end
+#src GPU%d VRM temperature
+#dst GPU%d 供电温度
+#end
+#src I confirm that I am aware of unofficial overclocking limitations and fully understand that MSI will not provide me any support on it
+#dst 我确认已知晓非官方超频的限制，并完全理解微星不会对此提供任何技术支持
+#end
+#src Power
+#dst 功耗
+#end
+#src GPU%d power
+#dst GPU%d 功耗
+#end
+#src Power percent
+#dst 功耗百分比
+#end
+#src GPU%d power percent
+#dst GPU%d 功耗百分比
+#end
+#src Frametime
+#dst 帧时间
+#end
+#src ms
+#dst 毫秒
+#end
+#src Temp limit
+#dst 温度限制
+#end
+#src GPU%d temp limit
+#dst GPU%d 温度限制
+#end
+#src Power limit
+#dst 功耗限制
+#end
+#src GPU%d power limit
+#dst GPU%d 功耗限制
+#end
+#src Voltage limit
+#dst 电压限制
+#end
+#src GPU%d voltage limit
+#dst GPU%d 电压限制
+#end
+#src OV max limit
+#dst 最大过压限制
+#end
+#src GPU%d OV max limit
+#dst GPU%d 最大过压限制
+#end
+#src FB usage
+#dst 帧缓冲占用
+#end
+#src GPU%d FB usage
+#dst GPU%d 帧缓冲占用
+#end
+#src VID usage
+#dst 视频引擎占用
+#end
+#src GPU%d VID usage
+#dst GPU%d 视频引擎占用
+#end
+#src BUS usage
+#dst 总线占用
+#end
+#src GPU%d BUS usage
+#dst GPU%d 总线占用
+#end
+#src No load limit
+#dst 无负载限制
+#end
+#src GPU%d no load limit
+#dst GPU%d 无负载限制
+#end
+#src CPU usage
+#dst CPU 占用率
+#end
+#src CPU%d usage
+#dst CPU%d 占用率
+#end
+#src RAM usage
+#dst 内存占用
+#end
+#src RAM usage \ process
+#dst 进程内存占用
+#end
+#src Commit charge
+#dst 虚拟内存提交量
+#end
+#src CPU temperature
+#dst CPU 温度
+#end
+#src CPU%d temperature
+#dst CPU%d 温度
+#end
+#src SLI sync limit
+#dst SLI 同步限制
+#end
+#src GPU%d SLI sync limit
+#dst GPU%d SLI 同步限制
+#end
+#src Frequency, MHz
+#dst 频率，MHz
+#end
+#src Voltage, mV
+#dst 电压，mV
+#end
+#src Power, %
+#dst 功耗，%
+#end
+#src OC Scanner
+#dst 自动超频扫描器 (OC Scanner)
+#end
+#src W
+#dst W
+#end
+#src CPU clock
+#dst CPU 频率
+#end
+#src CPU%d clock
+#dst CPU%d 频率
+#end
+#src Aux2 voltage
+#dst 辅助电压 2
+#end
+#src GPU%d aux2 voltage
+#dst GPU%d 辅助电压 2
+#end
+#src GPU temperature 2
+#dst GPU 温度 2
+#end
+#src GPU%d temperature 2
+#dst GPU%d 温度 2
+#end
+#src PCB temperature 2
+#dst PCB 温度 2
+#end
+#src PCB%d temperature 2
+#dst PCB%d 温度 2
+#end
+#src Memory temperature 2
+#dst 显存温度 2
+#end
+#src GPU%d memory temperature 2
+#dst GPU%d 显存温度 2
+#end
+#src VRM temperature 2
+#dst 供电温度 2
+#end
+#src GPU%d VRM temperature 2
+#dst GPU%d 供电温度 2
+#end
+#src GPU temperature 3
+#dst GPU 温度 3
+#end
+#src GPU%d temperature 3
+#dst GPU%d 温度 3
+#end
+#src PCB temperature 3
+#dst PCB 温度 3
+#end
+#src PCB%d temperature 3
+#dst PCB%d 温度 3
+#end
+#src Memory temperature 3
+#dst 显存温度 3
+#end
+#src GPU%d memory temperature 3
+#dst GPU%d 显存温度 3
+#end
+#src VRM temperature 3
+#dst 供电温度 3
+#end
+#src GPU%d VRM temperature 3
+#dst GPU%d 供电温度 3
+#end
+#src GPU temperature 4
+#dst GPU 温度 4
+#end
+#src GPU%d temperature 4
+#dst GPU%d 温度 4
+#end
+#src PCB temperature 4
+#dst PCB 温度 4
+#end
+#src PCB%d temperature 4
+#dst PCB%d 温度 4
+#end
+#src Memory temperature 4
+#dst 显存温度 4
+#end
+#src GPU%d memory temperature 4
+#dst GPU%d 显存温度 4
+#end
+#src VRM temperature 4
+#dst 供电温度 4
+#end
+#src GPU%d VRM temperature 4
+#dst GPU%d 供电温度 4
+#end
+#src GPU temperature 5
+#dst GPU 温度 5
+#end
+#src GPU%d temperature 5
+#dst GPU%d 温度 5
+#end
+#src PCB temperature 5
+#dst PCB 温度 5
+#end
+#src PCB%d temperature 5
+#dst PCB%d 温度 5
+#end
+#src Memory temperature 5
+#dst 显存温度 5
+#end
+#src GPU%d memory temperature 5
+#dst GPU%d 显存温度 5
+#end
+#src VRM temperature 5
+#dst 供电温度 5
+#end
+#src GPU%d VRM temperature 5
+#dst GPU%d 供电温度 5
+#end
+#src <GPU plugin>
+#dst <显卡插件>
+#end
+#src <CPU plugin>
+#dst <处理器插件>
+#end
+#src <motherboard plugin>
+#dst <主板插件>
+#end
+#src <RAM plugin>
+#dst <内存插件>
+#end
+#src <HDD plugin>
+#dst <硬盘插件>
+#end
+#src <NET plugin>
+#dst <网络插件>
+#end
+#src <PSU plugin>
+#dst <电源插件>
+#end
+#src <UPS plugin>
+#dst <UPS 插件>
+#end
+#src <miscellaneous plugin>
+#dst <其他插件>
+#end
+#src Framerate Min
+#dst 最低帧率
+#end
+#src Framerate Avg
+#dst 平均帧率
+#end
+#src Framerate Max
+#dst 最高帧率
+#end
+#src Framerate 1% Low
+#dst 1% Low 帧率
+#end
+#src Framerate 0.1% Low
+#dst 0.1% Low 帧率
+#end
+#src CPU power
+#dst CPU 功耗
+#end
+#src CPU%d power
+#dst CPU%d 功耗
+#end
+#src Fan speed 2
+#dst 风扇转速 2
+#end
+#src GPU%d fan speed 2
+#dst GPU%d 风扇转速 2
+#end
+#src Fan tachometer 2
+#dst 风扇转数 2
+#end
+#src GPU%d fan tachometer 2
+#dst GPU%d 风扇转数 2
+#end
+#src Fan speed 3
+#dst 风扇转速 3
+#end
+#src GPU%d fan speed 3
+#dst GPU%d 风扇转速 3
+#end
+#src Fan tachometer 3
+#dst 风扇转数 3
+#end
+#src GPU%d fan tachometer 3
+#dst GPU%d 风扇转数 3
+#end
+#src Fan 1
+#dst 风扇 1
+#end
+#src Fan 2
+#dst 风扇 2
+#end
+#src Fan 3
+#dst 风扇 3
+#end
+#src Fan 4
+#dst 风扇 4
+#end
+#src firmware
+#dst 固件控制
+#end
+#src %d nodes
+#dst %d 个节点
+#end

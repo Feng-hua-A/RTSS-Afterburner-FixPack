@@ -1,0 +1,693 @@
+#src Information
+#dst 信息
+#end
+#src System information
+#dst 系统信息
+#end
+#src General
+#dst 常规
+#end
+#src Master graphics processor selection
+#dst 主显示适配器选择
+#end
+#src Synchronize settings for similar graphics processors
+#dst 相同显示适配器同步设定
+#end
+#src General properties
+#dst 常规选项
+#end
+#src Start with Windows
+#dst 跟随Windows启动
+#end
+#src Start minimized
+#dst 启动时最小化
+#end
+#src Compatibility properties
+#dst 兼容性
+#end
+#src Enable hardware control and monitoring
+#dst 启用硬件控制与监控
+#end
+#src Enable low-level IO driver
+#dst 启用底层 IO 驱动程序
+#end
+#src Enable low-level hardware access interface
+#dst 使用底层硬件访问接口
+#end
+#src kernel mode
+#dst 内核模式
+#end
+#src user mode
+#dst 用户模式
+#end
+#src Unlock voltage control
+#dst 解锁电压调整控制
+#end
+#src reference design
+#dst 公版设计
+#end
+#src standard MSI
+#dst 标准微星 (MSI)
+#end
+#src extended MSI
+#dst 扩展微星 (MSI)
+#end
+#src Unlock voltage monitoring
+#dst 解锁电压监控控制
+#end
+#src Force constant voltage
+#dst 强行使用电压
+#end
+#src Restore settings after suspended mode
+#dst 休眠/睡眠唤醒后恢复设置
+#end
+#src Graphics processor type
+#dst 显卡芯片类型
+#end
+#src Update checking properties
+#dst 更新性能检测
+#end
+#src Check for available product updates
+#dst 检测正式版程序更新
+#end
+#src Check for available product beta versions
+#dst 检测测试版程序更新
+#end
+#src never
+#dst 禁止
+#end
+#src on startup
+#dst 开机启动
+#end
+#src on startup daily
+#dst 每天开机启动
+#end
+#src on startup weekly
+#dst 每周开机启动
+#end
+#src on startup monthly
+#dst 每月开机启动
+#end
+#src Check now
+#dst 现在检测
+#end
+#src AMD compatibility properties
+#dst AMD 显卡兼容性属性
+#end
+#src Extend official overclocking limits
+#dst 扩展官方超频限制
+#end
+#src Disable ULPS
+#dst 禁用 ULPS（超低功耗状态）
+#end
+#src Unofficial overclocking mode
+#dst 非官方超频模式
+#end
+#src disabled
+#dst 禁止
+#end
+#src with PowerPlay support
+#dst 支持 PowerPlay
+#end
+#src without PowerPlay support
+#dst 不支持 PowerPlay
+#end
+#src Reset display mode on applying unofficial overclocking
+#dst 应用非官方超频时重置显示模式
+#end
+#src Enable unified GPU usage monitoring
+#dst 启用统一 GPU 占用率监控
+#end
+#src Erase autosaved startup settings
+#dst 清除自动保存的开机启动设置
+#end
+#src Fan
+#dst 风扇
+#end
+#src Automatic fan control properties
+#dst 自动风扇转速控制选项
+#end
+#src Enable user defined software automatic fan control
+#dst 启用该软件用户自定义风扇转速控制
+#end
+#src Use firmware control mode
+#dst 使用显卡固件温控模式
+#end
+#src Temperature, 癈
+#dst 温度,度
+#end
+#src Fan speed, %
+#dst 风扇转速 %
+#end
+#src Predefined fan speed curve
+#dst 预设风扇转速曲线
+#end
+#src Custom
+#dst 自定义
+#end
+#src Default
+#dst 默认
+#end
+#src Fan speed update period (in milliseconds)
+#dst 风扇转速更新间隔 (毫秒)
+#end
+#src Temperature hysteresis (in 癈)
+#dst 热延迟 (in 度)
+#end
+#src Force fan speed update on each period
+#dst 每个周期强制更新风扇转速
+#end
+#src Override zero fan speed with hardware curve
+#dst 使用硬件曲线覆盖零转速停转
+#end
+#src Monitoring
+#dst 监控
+#end
+#src Hardware monitoring properties
+#dst 硬件监控设定
+#end
+#src Hardware polling period (in milliseconds)
+#dst 硬件存取间隔 (毫秒)
+#end
+#src Hardware monitoring history logging properties
+#dst 硬件监控日志选项
+#end
+#src Browse
+#dst 浏览
+#end
+#src Stop logging when log size exceeds this value (in MB)
+#dst 当日志文件超过这个容量时停止记录 (单位：MB)
+#end
+#src Recreate existing log files
+#dst 重建已有的日志文件
+#end
+#src Global monitoring hotkeys
+#dst 全局监控快捷键
+#end
+#src Begin logging
+#dst 开始记录日志
+#end
+#src End logging
+#dst 停止记录日志
+#end
+#src Active hardware monitoring graphs
+#dst 已启用的硬件监控图表
+#end
+#src Graph columns
+#dst 图表列数
+#end
+#src Data provider
+#dst 数据来源
+#end
+#src Graph limits
+#dst 图表上下限
+#end
+#src Correction formula
+#dst 数值校正公式
+#end
+#src Alarm when value is out of range
+#dst 数值超出范围时触发警报
+#end
+#src Override group name
+#dst 自定义分组名称
+#end
+#src Override graph name
+#dst 自定义监控项名称
+#end
+#src Enable data filtering
+#dst 启用数据过滤
+#end
+#src Layered graph color
+#dst 叠加图表颜色
+#end
+#src Show in On-Screen Display
+#dst 在OSD上显示
+#end
+#src classic
+#dst 经典
+#end
+#src Show in Logitech keyboard LCD display
+#dst 在罗技LCD键盘上显示
+#end
+#src Show in tray icon
+#dst 显示系统栏图标
+#end
+#src text
+#dst 仅文字
+#end
+#src barchart
+#dst 条形图
+#end
+#src text, graph
+#dst 文字 + 折线图
+#end
+#src On-Screen Display
+#dst OSD显示
+#end
+#src Global On-Screen Display hotkeys
+#dst OSD热键
+#end
+#src Toggle On-Screen Display
+#dst OSD功能启动切换
+#end
+#src Show On-Screen Display
+#dst 显示OSD
+#end
+#src Hide On-Screen Display
+#dst 隐藏OSD
+#end
+#src Additional On-Screen Display properties
+#dst 高级OSD显示选项
+#end
+#src Show system time
+#dst 显示系统时间
+#end
+#src Show On-Screen Display on captured screenshots and videos
+#dst 在截图或者视频时显示OSD信息
+#end
+#src On-Screen Display server compatibility properties
+#dst OSD服务端兼容性属性
+#end
+#src Toggle On-Screen Display server blocking
+#dst 切换到OSD服务端锁定
+#end
+#src Framerate limiter compatibility properties
+#dst 帧率限制器兼容性属性
+#end
+#src Toggle framerate limiter
+#dst 切换帧率限制器开关
+#end
+#src Enable framerate limiter
+#dst 启用帧率限制器
+#end
+#src Disable framerate limiter
+#dst 禁用帧率限制器
+#end
+#src More
+#dst 更多
+#end
+#src Benchmark
+#dst 帧率基准测试
+#end
+#src Global benchmark hotkeys
+#dst 全局基准测试快捷键
+#end
+#src Begin recording
+#dst 开始记录帧率
+#end
+#src End recording
+#dst 结束记录帧率
+#end
+#src Benchmark results file properties
+#dst 基准测试结果文件属性
+#end
+#src Benchmark results file
+#dst 测试结果保存路径
+#end
+#src Recreate existing benchmark results files
+#dst 覆盖已存在的基准测试结果文件
+#end
+#src Profiles
+#dst 自定义设定
+#end
+#src Profile contents
+#dst 配置文件保存内容
+#end
+#src Hardware settings
+#dst 硬件超频/风扇设置
+#end
+#src Monitoring settings
+#dst 硬件监控设置
+#end
+#src Global profile hotkeys
+#dst 自定义设定热键
+#end
+#src Profile
+#dst 自定义设定
+#end
+#src Automatic profiles management
+#dst 自动化个人自定义设定管理
+#end
+#src 2D profile
+#dst 2D 自定义设定
+#end
+#src 3D profile
+#dst 3D 自定义设定
+#end
+#src User Interface
+#dst 用户界面
+#end
+#src User interface properties
+#dst 用户界面属性
+#end
+#src English
+#dst 英文
+#end
+#src Language
+#dst 语种
+#end
+#src Show user interface tooltips
+#dst 显示用户界面提示
+#end
+#src Show user interface hints
+#dst 显示用户界面建议
+#end
+#src Single tray icon mode
+#dst 单托盘图标模式
+#end
+#src Regional properties
+#dst 区域与单位设置
+#end
+#src Temperature format
+#dst 温度单位
+#end
+#src Celsius
+#dst 摄氏度 (°C)
+#end
+#src Fahrenheit
+#dst 华氏度 (°F)
+#end
+#src Time format
+#dst 时间格式
+#end
+#src 12 hours
+#dst 12 小时制
+#end
+#src 24 hours
+#dst 24 小时制
+#end
+#src User interface skinning properties
+#dst 用户界面皮肤选项
+#end
+#src Skin composition mode
+#dst 皮肤合成模式
+#end
+#src traditional
+#dst 传统模式
+#end
+#src layered with colorkey
+#dst 色键分层透明
+#end
+#src layered with alpha
+#dst Alpha 通道半透明
+#end
+#src Skin transparency
+#dst 皮肤透明度
+#end
+#src Transparent
+#dst 透明
+#end
+#src Opaque
+#dst 不透明
+#end
+#src Screen capture
+#dst 截图
+#end
+#src Global screen capture hotkeys
+#dst 全局截图快捷键
+#end
+#src Screen capture properties
+#dst 截图选项
+#end
+#src Screenshot format
+#dst 图片格式
+#end
+#src Screenshots folder
+#dst 图片路径
+#end
+#src View
+#dst 查看
+#end
+#src Video capture
+#dst 视频摄录
+#end
+#src Video prerecord
+#dst 视频预录制
+#end
+#src manual
+#dst 手动
+#end
+#src auto
+#dst 自动
+#end
+#src Prerecord buffer limit
+#dst 预录制缓存上限
+#end
+#src sec or
+#dst 秒 或
+#end
+#src MB in
+#dst MB 存于
+#end
+#src RAM
+#dst 内存
+#end
+#src file
+#dst 硬盘文件
+#end
+#src Global video capture hotkeys
+#dst 全局屏摄热键
+#end
+#src Video capture properties
+#dst 屏摄选项
+#end
+#src Capture mode
+#dst 录制捕获模式
+#end
+#src mixed
+#dst 混合
+#end
+#src desktop
+#dst 桌面
+#end
+#src 3D application
+#dst 3D 程序
+#end
+#src Frame size
+#dst 帧大小
+#end
+#src full frame
+#dst 原始全尺寸
+#end
+#src 1/2 frame
+#dst 1/2 尺寸
+#end
+#src 1/3 frame
+#dst 1/3 尺寸
+#end
+#src 1/4 frame
+#dst 1/4 尺寸
+#end
+#src Video format
+#dst 视频格式
+#end
+#src Container format
+#dst 视频封装格式
+#end
+#src uncompressed
+#dst 无压缩
+#end
+#src RTV1 compression
+#dst RTV1 压缩
+#end
+#src MJPG compression
+#dst MJPG 压缩
+#end
+#src 1 FPS
+#dst 1 FPS
+#end
+#src 100 FPS
+#dst 100 FPS
+#end
+#src Enable gamma correction
+#dst 启用 Gamma 伽马校正
+#end
+#src Videos folder
+#dst 视频路径
+#end
+#src Video capture compatibility properties
+#dst 视频录制兼容性
+#end
+#src Multithreaded optimization
+#dst 多线程优化
+#end
+#src automatic
+#dst 自动
+#end
+#src 1 compression thread
+#dst 1 线程压缩
+#end
+#src 2 compression threads
+#dst 2 线程压缩
+#end
+#src 3 compression threads
+#dst 3 线程压缩
+#end
+#src 4 compression threads
+#dst 4 线程压缩
+#end
+#src 5 compression threads
+#dst 5 线程压缩
+#end
+#src 6 compression threads
+#dst 6 线程压缩
+#end
+#src 7 compression threads
+#dst 7 线程压缩
+#end
+#src 8 compression threads
+#dst 8 线程压缩
+#end
+#src Crop video dimensions to make it multiples of 16
+#dst 裁剪画面尺寸为 16 的整数倍
+#end
+#src Audio capture properties
+#dst 音频录制选项
+#end
+#src Downmix multichannel audio to stereo
+#dst 多声道立体声混音
+#end
+#src stereo rip
+#dst 立体声提取
+#end
+#src stereo mix
+#dst 立体声混音
+#end
+#src Mix multiple audio tracks
+#dst 混合多条音轨
+#end
+#src None
+#dst 无
+#end
+#src Auto select
+#dst 自动选择
+#end
+#src DirectSound capture device
+#dst DirectSound 硬件录制
+#end
+#src WASAPI playback device
+#dst WASAPI 硬件回放
+#end
+#src WASAPI capture device
+#dst WASAPI 硬件录制
+#end
+#src Audio source #1
+#dst 音频源 #1
+#end
+#src Audio source #2
+#dst 音频源 #2
+#end
+#src Push-To-Talk hotkey
+#dst 按键说话快捷键
+#end
+#src There are no devices available
+#dst 未检测到可用设备
+#end
+#src Enable MJPG decoder
+#dst 启用内置 MJPG 解码器
+#end
+#src Use dedicated encoder server
+#dst 使用独立编码服务器
+#end
+#src NV12 compression
+#dst NV12 压缩
+#end
+#src Voltage control
+#dst 电压控制
+#end
+#src Voltage control properties
+#dst 电压控制属性
+#end
+#src OK
+#dst 确定
+#end
+#src Cancel
+#dst 取消
+#end
+#src Hardware monitoring plugins
+#dst 硬件监控插件
+#end
+#src Active plugin modules
+#dst 已启用的插件模块
+#end
+#src Setup
+#dst 设置
+#end
+#src On-Screen Display layout
+#dst OSD 屏幕显示布局
+#end
+#src Active layout selection
+#dst 选择当前布局
+#end
+#src Active layout properties
+#dst 当前布局属性
+#end
+#src Reset
+#dst 重置
+#end
+#src Apply
+#dst 应用
+#end
+#src Color
+#dst 颜色
+#end
+#src Add color
+#dst 添加颜色
+#end
+#src Variable slot
+#dst 变量槽位
+#end
+#src Add alignment
+#dst 添加对齐
+#end
+#src Width (in characters)
+#dst 宽度（字符数）
+#end
+#src Type
+#dst 类型
+#end
+#src left
+#dst 左对齐
+#end
+#src right
+#dst 右对齐
+#end
+#src Add size
+#dst 添加字号
+#end
+#src Size (in percents)
+#dst 大小（百分比）
+#end
+#src Style
+#dst 样式
+#end
+#src superscript
+#dst 上标
+#end
+#src subscript
+#dst 下标
+#end
+#src Add item(s)
+#dst 添加监控项
+#end
+#src Alarm settings
+#dst 警报设置
+#end
+#src Timeout (in milliseconds)
+#dst 触发延时（毫秒）
+#end
+#src Play sound on alarm
+#dst 警报时播放提示音
+#end
+#src Launch application on alarm
+#dst 警报时启动程序
+#end
+#src Path
+#dst 路径
+#end
+#src Command line
+#dst 命令行参数
+#end
+#src Overclocking is disabled due to debug mod
+#dst 调试模式下已禁用超频
+#end

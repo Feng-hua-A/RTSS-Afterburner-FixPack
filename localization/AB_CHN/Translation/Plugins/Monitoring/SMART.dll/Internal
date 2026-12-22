@@ -1,0 +1,9 @@
+#src HDD temperature
+#dst Ó²ÅÌÎÂ¶È
+#end
+#src HDD%d temperature
+#dst Ó²ÅÌ%d ÎÂ¶È
+#end
+#src HDD%d temperature 2
+#dst Ó²ÅÌ%d ÎÂ¶È 2
+#end

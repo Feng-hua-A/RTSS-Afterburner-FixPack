@@ -1,0 +1,12 @@
+#src classic
+#dst 经典样式
+#end
+#src modern
+#dst 现代彩色
+#end
+#src modern mono
+#dst 现代单色
+#end
+#src modern web
+#dst 现代网页风格
+#end
