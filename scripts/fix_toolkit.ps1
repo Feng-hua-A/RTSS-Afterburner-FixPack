@@ -3,7 +3,13 @@ param([switch]$NoElevate)
 
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 $OutputEncoding = [System.Text.Encoding]::UTF8
-$Host.UI.RawUI.WindowTitle = "MSI Afterburner + RTSS 一键排雷修复 & 全中文汉化包 v1.3"
+$ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
+$PackRoot  = Split-Path -Parent $ScriptDir
+$VersionFile = Join-Path $PackRoot "VERSION"
+$PackVersion = if (Test-Path $VersionFile) { ((Get-Content $VersionFile -Encoding UTF8 -ErrorAction SilentlyContinue | Select-Object -First 1) -as [string]).Trim() } else { "v1.4.0" }
+if ([string]::IsNullOrWhiteSpace($PackVersion)) { $PackVersion = "v1.4.0" }
+
+$Host.UI.RawUI.WindowTitle = "MSI Afterburner + RTSS 一键排雷修复 & 全中文汉化包 $PackVersion"
 
 if (-not $NoElevate) {
     $isAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
@@ -16,14 +22,13 @@ if (-not $NoElevate) {
 
 $ErrorActionPreference = "Stop"
 
-$ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
-$PackRoot  = Split-Path -Parent $ScriptDir
 $BackupDir = Join-Path $PackRoot "backups"
 $BlacklistFile = Join-Path $PackRoot "blacklist.txt"
 $ChnSourceDir   = Join-Path $PackRoot "localization\CHN"
 $ChnSkinFile    = Join-Path $PackRoot "localization\default_chn.usf"
 $AbChnSourceDir = Join-Path $PackRoot "localization\AB_CHN\Translation"
-$UpdaterScript  = Join-Path $ScriptDir "official_updater.ps1"
+$UpdaterScript     = Join-Path $ScriptDir "official_updater.ps1"
+$PackUpdaterScript = Join-Path $ScriptDir "update_pack.ps1"
 
 # ==================== 工具函数 ====================
 
@@ -643,9 +648,66 @@ function Run-HealthCheck {
     }
 }
 
+function Parse-PackSemVer([string]$Tag) {
+    if (-not $Tag) { return [version]"0.0.0" }
+    $clean = ($Tag.Trim() -replace '^[vV]', '')
+    if ($clean -match '^(\d+)(?:\.(\d+))?(?:\.(\d+))?(?:\.(\d+))?') {
+        $maj = [int]$Matches[1]
+        $min = if ($Matches[2]) { [int]$Matches[2] } else { 0 }
+        $pat = if ($Matches[3]) { [int]$Matches[3] } else { 0 }
+        $rev = if ($Matches[4]) { [int]$Matches[4] } else { 0 }
+        return (New-Object System.Version($maj, $min, $pat, $rev))
+    }
+    return [version]"0.0.0"
+}
+
+function Show-PackUpdateBanner {
+    # 静默检查 GitHub 最新版本（带 6 小时本地缓存，超时 2.5 秒自动跳过，不影响离线使用）
+    try {
+        $cacheFile = Join-Path $env:TEMP "rtss_fixpack_update_cache.json"
+        $latestTag = $null
+        if (Test-Path $cacheFile) {
+            $cache = Get-Content $cacheFile -Raw -Encoding UTF8 -ErrorAction SilentlyContinue | ConvertFrom-Json
+            if ($cache -and $cache.CheckedAt -and $cache.LatestTag) {
+                $age = ((Get-Date) - [DateTime]::Parse($cache.CheckedAt)).TotalHours
+                if ($age -lt 6) {
+                    $latestTag = [string]$cache.LatestTag
+                }
+            }
+        }
+        if (-not $latestTag) {
+            try {
+                [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
+            } catch {}
+            $req = [System.Net.HttpWebRequest]::Create("https://api.github.com/repos/Feng-hua-A/RTSS-Afterburner-FixPack/releases/latest")
+            $req.Method = "GET"
+            $req.Timeout = 2500
+            $req.ReadWriteTimeout = 2500
+            $req.UserAgent = "RTSS-Afterburner-FixPack-Updater"
+            $req.Accept = "application/vnd.github+json"
+            $resp = $req.GetResponse()
+            $sr = New-Object System.IO.StreamReader($resp.GetResponseStream(), [System.Text.Encoding]::UTF8)
+            $json = $sr.ReadToEnd()
+            $sr.Close()
+            $resp.Close()
+            $rel = $json | ConvertFrom-Json
+            if ($rel -and $rel.tag_name) {
+                $latestTag = [string]$rel.tag_name
+                $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
+                $cObj = @{ CheckedAt = (Get-Date).ToString("o"); LatestTag = $latestTag; HtmlUrl = [string]$rel.html_url }
+                [System.IO.File]::WriteAllText($cacheFile, ($cObj | ConvertTo-Json -Compress), $utf8NoBom)
+            }
+        }
+        if ($latestTag -and ((Parse-PackSemVer $PackVersion).CompareTo((Parse-PackSemVer $latestTag)) -lt 0)) {
+            Write-Warn ("发现工具包新版本：{0}（当前 {1}）— 输入 [11] 或双击「更新本工具包.bat」即可自动同步 GitHub 最新版！" -f $latestTag, $PackVersion)
+        }
+    } catch {}
+}
+
 # ==================== 主程序 ====================
 
-Write-Title "MSI Afterburner + RTSS 一键排雷修复 & 全中文汉化包 v1.3"
+Write-Title "MSI Afterburner + RTSS 一键排雷修复 & 全中文汉化包 $PackVersion"
+Show-PackUpdateBanner
 
 $RtssDir = Find-InstallDir -ExeName "RTSS.exe" -DefaultSubPaths @(
     "Program Files (x86)\RivaTuner Statistics Server",
@@ -683,6 +745,7 @@ while ($true) {
     Write-Host "  [8] 检查并走官方渠道更新（微软 Winget 官方源一键升级 / 官网直链）" -ForegroundColor Cyan
     Write-Host "  [9] 一键还原历史备份"
     Write-Host "  [10] 仅运行系统健康体检（只读，不改任何文件）"
+    Write-Host "  [11] 检查并自动升级本工具包（同步 GitHub 最新版）" -ForegroundColor Yellow
     Write-Host "  [0] 退出"
     Write-Host ""
     $choice = (Read-Host "请输入编号").Trim()
@@ -766,12 +829,20 @@ while ($true) {
                 Exit-WithCountdown 2
             }
         }
+        "11" {
+            if (Test-Path $PackUpdaterScript) {
+                & powershell -NoProfile -ExecutionPolicy Bypass -File $PackUpdaterScript -NoPause
+                Exit-WithCountdown 2
+            } else {
+                Write-Err "未找到 update_pack.ps1"
+            }
+        }
         "0" {
             Write-Host "已退出。" -ForegroundColor Gray
             break
         }
         default {
-            Write-Warn "无效输入，请输入 0-10。"
+            Write-Warn "无效输入，请输入 0-11。"
         }
     }
     if ($choice -eq "0") { break }

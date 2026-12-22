@@ -1,9 +1,17 @@
 ﻿#Requires -Version 5.1
-param([string]$Version = "v1.2.0")
+param([string]$Version = "")
 $ErrorActionPreference = "Stop"
 
 $ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $PackRoot  = Split-Path -Parent $ScriptDir
+if ([string]::IsNullOrWhiteSpace($Version)) {
+    $vFile = Join-Path $PackRoot "VERSION"
+    if (Test-Path $vFile) {
+        $Version = ((Get-Content $vFile -Encoding UTF8 | Select-Object -First 1) -as [string]).Trim()
+    } else {
+        $Version = "v1.4.0"
+    }
+}
 $DistDir   = Join-Path $PackRoot "dist"
 $StageDir  = Join-Path $DistDir "RTSS-Afterburner-FixPack"
 $ZipPath   = Join-Path $DistDir "RTSS-Afterburner-FixPack-$Version.zip"
@@ -13,8 +21,10 @@ if (Test-Path $ZipPath)  { Remove-Item $ZipPath -Force }
 New-Item -ItemType Directory -Path $StageDir -Force | Out-Null
 
 $includeItems = @(
+    "VERSION",
     "一键修复.bat",
     "检查官方更新.bat",
+    "更新本工具包.bat",
     "紧急解锁与拉回窗口.bat",
     "blacklist.txt",
     "README.md",

@@ -15,15 +15,18 @@
 ## 2. 仓库结构
 
 ```text
+├── VERSION                      # 工具包当前语义化版本号（如 v1.4.0，供自动升级与打包脚本读取）
 ├── 一键修复.bat                  # 纯 ASCII 启动器 -> scripts/fix_toolkit.ps1
 ├── 检查官方更新.bat               # 纯 ASCII 启动器 -> scripts/official_updater.ps1
+├── 更新本工具包.bat               # 纯 ASCII 启动器 -> scripts/update_pack.ps1
 ├── 紧急解锁与拉回窗口.bat          # 纯 ASCII 启动器 -> scripts/emergency_unlock.ps1
 ├── blacklist.txt                # RTSS 防误注入桌面软件屏蔽名单（一行一个 .exe，# 注释）
 ├── scripts/
-│   ├── fix_toolkit.ps1          # 主交互工具（黑名单/HDR/GPU功耗微卡顿/Detours/汉化/备份还原/体检）
+│   ├── fix_toolkit.ps1          # 主交互工具（黑名单/HDR/GPU功耗微卡顿/Detours/汉化/备份还原/体检/启动版本提示）
 │   ├── official_updater.ps1     # 微软 Winget 官方源检测与安全升级（自动保留黑名单与汉化皮肤）
+│   ├── update_pack.ps1          # 本工具包自动升级脚本（查 GitHub Releases API + 302 兜底，保留 backups/ 与自定义黑名单）
 │   ├── emergency_unlock.ps1     # Wait Chain 扫描 Access_Hook 死锁解锁 + 拉回 (-32000,-32000) 屏幕外窗口
-│   └── build_release.ps1        # 打包纯净 Release ZIP（排除 backups/、.git/ 与打包脚本自身）
+│   └── build_release.ps1        # 打包纯净 Release ZIP（自动读取 VERSION，排除 backups/、.git/ 与打包脚本自身）
 ├── localization/
 │   ├── AB_CHN/                  # MSI Afterburner 4.6.7 补全简体中文语言包（892 条 0 遗漏，#src CP1252 / #dst GBK）
 │   ├── CHN/                     # RTSS 官方原生简体中文语言包（GBK / Codepage 936）

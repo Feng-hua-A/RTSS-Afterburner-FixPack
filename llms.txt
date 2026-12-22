@@ -10,9 +10,11 @@
 
 ## Core Files
 
+- [VERSION](VERSION): Semantic version marker (e.g. `v1.4.0`) used by the self-updater and release packager.
 - [blacklist.txt](blacklist.txt): Editable list of 40+ WebView2 / Electron / desktop apps excluded from RTSS global hooking (`EnableHooking=0`) to prevent `Access_Hook` global mutex deadlocks.
-- [scripts/fix_toolkit.ps1](scripts/fix_toolkit.ps1): Interactive toolkit for blacklist exclusions, HDR color-space conversion (`HDR=-1/1/2`), disabling Afterburner GPU Power polling stutter (`-GPU* power`), enabling `UseDetours=1`, installing Simplified Chinese UI + skin, automatic backups, and 1-click restore.
+- [scripts/fix_toolkit.ps1](scripts/fix_toolkit.ps1): Interactive toolkit for blacklist exclusions, HDR color-space conversion (`HDR=-1/1/2`), disabling Afterburner GPU Power polling stutter (`-GPU* power`), enabling `UseDetours=1`, installing Simplified Chinese UI + skin, automatic backups, 1-click restore, and silent startup update banner.
 - [scripts/official_updater.ps1](scripts/official_updater.ps1): Official version checker and safe updater via Microsoft Winget (`Guru3D.RTSS`, `Guru3D.Afterburner`, `Guru3D.Afterburner.Beta`) preserving custom profiles and Chinese skin.
+- [scripts/update_pack.ps1](scripts/update_pack.ps1): Self-updater that checks GitHub Releases (`/releases/latest` API with 302 redirect fallback), downloads and verifies the release ZIP, replaces scripts/localization cleanly, and preserves `backups/` plus custom `blacklist.txt` entries.
 - [scripts/emergency_unlock.ps1](scripts/emergency_unlock.ps1): Windows Wait Chain Traversal scanner to unlock `Access_Hook` deadlocks and pull off-screen `(-32000,-32000)` windows back to the primary monitor.
 - [scripts/build_release.ps1](scripts/build_release.ps1): Clean distributable ZIP builder excluding local backups and `.git`.
 - [localization/default_chn.usf](localization/default_chn.usf): Officially compiled Simplified Chinese Metro main-window skin (`Microsoft YaHei UI`, GDI pixel-hinted).

@@ -191,6 +191,7 @@ if ($hasWinget) {
     Write-Host "  [3] 一键升级 MSI Afterburner 到官方最新 Beta 版（Guru3D.Afterburner.Beta）"
 }
 Write-Host "  [4] 在浏览器中打开唯一官方下载页（MSI 官网 + Guru3D 官方 RTSS 页）"
+Write-Host "  [5] 检查并升级本修复工具包自身（同步 GitHub 最新版）" -ForegroundColor Yellow
 Write-Host "  [0] 返回 / 退出"
 Write-Host ""
 
@@ -204,6 +205,14 @@ switch ($ans) {
         Start-Process $RtssOfficialUrl
         Start-Process $AbBetaOfficialUrl
         Write-Ok "已用默认浏览器打开 MSI 官网与 Guru3D 官方下载页。"
+    }
+    "5" {
+        $packUpd = Join-Path $ScriptDir "update_pack.ps1"
+        if (Test-Path $packUpd) {
+            & powershell -NoProfile -ExecutionPolicy Bypass -File $packUpd -NoPause
+        } else {
+            Write-Err "未找到 update_pack.ps1"
+        }
     }
     "0" { Write-Info "已退出更新检测。" }
     default { Write-Warn "无效选项。" }
